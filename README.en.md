@@ -1,82 +1,104 @@
-# AI Sociology
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+    <img src="assets/banner-light.png" alt="AI Sociology: where humans stand as AI scales" width="100%">
+  </picture>
+</p>
 
-## Human Finitude, Expanding Generation, and the Reorganization of Social Order
+<h3 align="center">Watch how AI changes. Find where people stand.</h3>
 
-**An open theoretical framework and research toolkit**
+<p align="center">
+When generation becomes almost free, how are human time, work, relationships and dignity repriced?<br>
+A framework that <b>publicly tracks where it is right and wrong</b>, plus 14 experts and skills you can load into an AI assistant.
+</p>
 
-[中文](README.md) · [Foundations](theory/01-foundations.en.md) · [Five-volume index](theory/README.md) · [References](theory/REFERENCES.md)
+<p align="center">
+  <a href="#-ten-judgments-for-2026">Ten judgments</a> ·
+  <a href="evidence/2026.md">2026 evidence tracker (zh)</a> ·
+  <a href="#-get-started-in-three-minutes">Get started</a> ·
+  <a href="theory/README.md">Five volumes</a> ·
+  <a href="README.md">中文</a>
+</p>
 
-How do time, choice, relationships and work change as answers, images and services become easier to obtain?
+<p align="center">
+  <a href="https://github.com/strongqiang100/ai-sociology/actions/workflows/validate.yml"><img src="https://img.shields.io/github/actions/workflow/status/strongqiang100/ai-sociology/validate.yml?style=flat-square&label=checks" alt="checks"></a>
+  <a href="https://github.com/strongqiang100/ai-sociology/releases/latest"><img src="https://img.shields.io/github/v/release/strongqiang100/ai-sociology?style=flat-square" alt="release"></a>
+  <a href="https://agentskills.io"><img src="https://img.shields.io/badge/Agent%20Skills-compatible-1F2A44?style=flat-square" alt="Agent Skills"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/strongqiang100/ai-sociology?style=flat-square" alt="MIT"></a>
+</p>
 
-When reports become quicker to write, do they become easier to review? Who controls the time saved at work? As content becomes cheaper to produce, whose work still gets seen?
+---
 
-These questions lead into an examination of time, attention, emotion, work, relationships and distribution. Each argument retains its conditions and considers circumstances in which the result could reverse.
+A report takes minutes to write, yet someone still has to check it line by line. Time saved at work is quickly refilled with new tasks. A new tool is barely learned before an easier one appears.
 
-16 principles · 16 domains · 128 variables · 64 conditional paths · 8 formal models · Chinese and English
+**Production gets faster; life does not automatically follow.** This project asks who ends up with the time, money and opportunity that AI saves, and who decides.
 
-This is an open research framework. Derivations state assumptions; unvalidated paths remain hypotheses rather than predetermined conclusions.
+## 🧭 Where to start
 
-## Start reading
-
-| Question | Reading |
+| If you are… | Start here |
 |---|---|
-| Where does the framework begin, and which principles persist? | [I · Foundations and principles](theory/01-foundations.en.md) |
-| How do time, emotion, intelligence, content and scarcity differ? | [II · 128-variable atlas](theory/02-variable-atlas.en.md) |
-| How can two, three or four variables produce different outcomes? | [III · 64 conditional derivations](theory/03-derivation-pool.en.md) |
-| How are equilibrium, bargaining and other models actually derived? | [IV · Games and formal models](theory/04-games-and-models.en.md) |
-| How can claims be tested, challenged, expanded and cited? | [V · Evidence and research protocol](theory/05-research-protocol.en.md) |
+| Worried about being replaced but unsure what you fear | [Anxiety decomposition](skills/ai-sociology-anxiety-decomp) → [Role scan](skills/ai-sociology-role-scan) |
+| Feeling that every tool you learn is obsolete | [Learning clocks](theory/extensions/learning-clocks.en.md) |
+| Wanting to load the method into your assistant | [Install](docs/06-install.md) |
+| Researching, citing or challenging the framework | [Five volumes](theory/README.md) · [Research protocol](theory/05-research-protocol.en.md) |
 
-## Core questions
+## 💡 Ten judgments for 2026
 
-**Finitude.** Time, attention and recovery are bounded, while capacities, support and control can change.
+Each judgment states when it fails and links to a theory identifier. **They are judgments, not laws.**
 
-**Conditional devaluation.** Generation prices, formal rarity, signal informativeness and skill returns are distinct; task prices do not measure human worth.
+| # | Judgment | Fails when | IDs |
+|---|---|---|---|
+| 1 | AI squeezes out the *first* job more than the job itself | US payroll evidence is relative and may not transfer; entry-level hiring recovers | P13 |
+| 2 | Feeling faster is not being faster | Greenfield or unfamiliar work can genuinely speed up | P01 · D003 |
+| 3 | Smooth AI practice can mean worse exam results | Tools that give hints rather than answers removed the harm in one trial | 6.5 · M07 |
+| 4 | Companionship can relieve loneliness without curing it | Causality is hard to identify; lonely people use more | 6.6 |
+| 5 | A one-person company concentrates all the risk in one person | Platforms, insurance or stable clients share the risk | P14 |
+| 6 | The more capable the agent, the more valuable whoever can stop it | Low-stakes, reversible tasks need little oversight | P14 · M04 |
+| 7 | As content gets cheap, provenance gets valuable | Labels can be stripped; trust may move to relationships instead | P10 |
+| 8 | AI's pace ultimately waits for the grid | Efficiency gains or distributed energy relax the constraint | P15 |
+| 9 | Not keeping up with tools may not be your fault | Mature, stable tool domains | Learning clocks |
+| 10 | Halving labor per task can cut, keep or double total hours | Saturated demand or no price pass-through | M05 · Fig. 2 |
 
-**Branching mechanisms.** The same capability gain may produce opposite results under different demand, ownership, bargaining and institutions.
+Full cards with sources (Chinese): [cards/README.md](cards/README.md)
 
-**Open conclusions.** Important derivations require boundaries, alternatives and observations that could weaken them.
+## ⚡ Get started in three minutes
 
-![Figure 1: Theoretical architecture and variable domains](theory/figures/fig01-framework.png)
-
-**Figure 1 · Theoretical architecture and variable domains.** a, Human conditions, technical supply and institutions affect life through allocation, delegation and adaptation. Arrows select proposed links, not a complete causal graph. b, Sixteen domains with eight variables each. c, Relations among principles, variables, hypotheses, models and empirical inquiry. Conceptual schematic; no effect estimates.
-
-## Learning and tool updates
-
-What if an easier substitute appears before a tool has been mastered? The new [learning-clocks extension](theory/extensions/learning-clocks.en.md) separates releases from useful windows and analyzes incremental benefit, transfer value, waiting and perceived learning futility. Its formulas are conditional models, not scores of a person's worth.
-
-
-## Continue the research
-
-Run from the repository root using standard-library Python:
+Skills follow the [Agent Skills](https://agentskills.io) open standard:
 
 ```bash
-python3 scripts/explore_theory.py --stats
-python3 scripts/explore_theory.py --variables V009 V057 V098 V097 --order 3 --limit 4
-python3 scripts/check_theory.py
+git clone https://github.com/strongqiang100/ai-sociology.git
+cp -r ai-sociology/skills/* ~/.claude/skills/      # Claude Code
+cp -r ai-sociology/skills/* ~/.agents/skills/      # shared directory
 ```
 
-The enumerator covers **11,017,504** unordered candidate tuples of orders two through four. Candidates are not derived or validated causal relationships. Develop mechanisms from the [64 cards](theory/03-derivation-pool.en.md) and [proposal template](theory/templates/research-proposal.md).
+No installation needed to read: everything is plain Markdown. Copy-paste prompts (Chinese): [prompts/README.md](prompts/README.md).
 
-## Getting started
+## 🗺️ Theory
 
-Existing assets remain available: [Installation](docs/06-install.md) · [Experts](docs/03-experts.md) · [Skills](docs/05-skills.md) · [Downloads](dist/).
+![Theoretical architecture and variable domains](theory/figures/fig01-framework.png)
 
-## Assets
+| Volume | Question |
+|---|---|
+| [I · Foundations](theory/01-foundations.en.md) | Which constraints persist? Sixteen principles |
+| [II · Variable atlas](theory/02-variable-atlas.en.md) | How are 128 variables defined and measured? |
+| [III · Derivation pool](theory/03-derivation-pool.en.md) | Why can the same change produce opposite outcomes? 64 cards |
+| [IV · Games and models](theory/04-games-and-models.en.md) | Eight reproducible models |
+| [V · Research protocol](theory/05-research-protocol.en.md) | How to test, challenge and cite |
+| [Extension · Learning clocks](theory/extensions/learning-clocks.en.md) | What to learn when tools change faster than people |
 
-The repository includes eight experts or expert teams and six skills. See the [evidence and research protocol](theory/05-research-protocol.en.md) for research methods.
+## 🧪 What makes it different
 
-## Framework
+- Every forecast states how it could be wrong.
+- Six kinds of statement are kept apart: definition, constraint, regularity, hypothesis, model, normative judgment.
+- No fear-selling, no comfort-selling. Structural change is not recast as personal failure.
+- Support and challenges are both recorded in the [evidence tracker](evidence/2026.md).
 
-Start with the [five-volume framework](theory/README.md). The earlier 16 applied modules remain accessible through [historical framework navigation](docs/02-framework.md).
+## 🤝 Contribute
 
-## Documentation and contribution
+[Open an issue](https://github.com/strongqiang100/ai-sociology/issues/new/choose) · [CONTRIBUTING.md](CONTRIBUTING.md) · [Changelog](CHANGELOG.md)
 
-[Theory](theory/README.md) · [Existing usage documentation](docs/README.md) · [Contributing](CONTRIBUTING.md) · [Changelog](CHANGELOG.md). Theory contributions require definitions, conditions, opposing branches, evidence and challenges as specified in Volume V.
+If this framework helped you think something through, **a ⭐ helps others find it**.
 
-## Citation
+---
 
-AI Sociology. (2026). *AI Sociology: Human Finitude, Expanding Generation, and the Reorganization of Social Order*. Cite the relevant section or proposition ID.
-
-## License
-
-Text and code retain the [MIT license](LICENSE). Rights to cited third-party materials remain with their respective rights holders.
+<sub>Citation: AI Sociology. (2026). *AI Sociology: Human Finitude, Expanding Generation, and the Reorganization of Social Order*. Cite the relevant section or proposition ID · [CITATION.cff](CITATION.cff) · [MIT](LICENSE) · Banner [rendered from code](scripts/render_cover.py)</sub>

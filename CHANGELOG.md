@@ -5,6 +5,14 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## Reader-facing redesign - 2026-12-08
+
+- Rewrote both READMEs: reader routing, ten judgments with failure conditions, 2026 evidence summary, three-minute start.
+- Added `cards/` (16 judgment cards), `evidence/2026.md` (studies mapped to theory IDs, with support/challenge and verification grades), `predictions.md` (public forecasts with falsification conditions), `prompts/` (copy-paste versions of five tools) and `docs/zh/install.md` (Agent Skills install guide).
+- Added a code-rendered banner and social preview (`scripts/render_cover.py`, `assets/`).
+- Fixed Volume II tables: blank lines between rows prevented 256 rows from rendering as tables on GitHub; `check_theory.py` now rejects blank lines inside tables and checks links in the new pages.
+- Generalized the expression guidance in the main expert (module 05 renamed to expression discipline and glossary) and rebuilt the affected packages.
+
 ## Learning clocks extension - 2026-10-11
 
 - Added Chinese/English task-level analysis of learning delay, useful-life windows, transfer value, full costs and bounded waiting.

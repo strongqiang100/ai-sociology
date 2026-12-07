@@ -2,6 +2,8 @@
 
 [Five-volume theory](../theory/README.md) · [中文总纲](../theory/01-foundations.zh-CN.md) · [English foundations](../theory/01-foundations.en.md).
 
+中文读者：[安装说明](zh/install.md) · [16 张判断卡](../cards/README.md) · [2026 证据追踪](../evidence/2026.md) · [通用提示词版](../prompts/README.md)
+
 | Document | Read it when |
 | :--- | :--- |
 | [01 · Getting started](01-getting-started.md) | You have just arrived and want orientation |
