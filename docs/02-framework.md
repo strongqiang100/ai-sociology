@@ -71,12 +71,12 @@ discipline for borrowed material, and the data-anchor library.
 
 **Read it when** you are about to assert a number, or to reuse someone else's framing.
 
-### 05 · Practitioner profile
+### 05 · Expression discipline and glossary
 
-[`05_从业者经验画像.md`](../experts/ai-sociology/skills/ai-sociology-framework/references/05_从业者经验画像.md)
+[`05_表达纪律与术语注解.md`](../experts/ai-sociology/skills/ai-sociology-framework/references/05_表达纪律与术语注解.md)
 
-The observation stances available to the expert, the phrasing that can be used directly, the limits on
-using them, and a plain-language glossary.
+The observation points a judgement can rest on, how to write concrete details without personal
+identifiers, the limits on using them, and a plain-language glossary.
 
 **Read it when** a judgement needs to be stated in the language of the industry it is about.
 

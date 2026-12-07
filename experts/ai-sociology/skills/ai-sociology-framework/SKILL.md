@@ -23,7 +23,7 @@ description: The working knowledge base behind the AI Sociology expert — axiom
 | 拆一条 AI 新闻 / 一个产品 / 一家公司 / 一个行业 | `references/02_变量盘查八问.md` |
 | 写选题、写口播、做标题、过成稿检查 | `references/03_表达与选题规范.md` |
 | 标证据等级、处理转述材料、声明边界 | `references/04_证据分级与引用边界.md` |
-| 调用从业者经验视角 | `references/05_从业者经验画像.md` |
+| 写观察细节、查术语白话注解 | `references/05_表达纪律与术语注解.md` |
 
 ## 二、分册（11 册，按需展开，不必从头读）
 

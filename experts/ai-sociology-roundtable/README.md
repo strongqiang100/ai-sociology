@@ -83,7 +83,7 @@
 
 ## 头像
 
-`avatars/expert.png`（团队）+ `avatars/{agent-id}.png`（7 个成员，统一本人照片）
+`avatars/expert.png`（团队）+ `avatars/{agent-id}.png`（7 个成员，统一使用项目图标）
 
 ## 安装位置
 
