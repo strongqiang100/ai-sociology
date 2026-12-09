@@ -1,368 +1,258 @@
 {
   "_note": "Single source for cards/README.md, cards/README.en.md and card images. Rendered by scripts/render_visuals.py.",
   "sections": {
-    "work": {
-      "zh": "工作",
-      "en": "Work"
-    },
-    "time": {
-      "zh": "时间与效率",
-      "en": "Time and efficiency"
-    },
-    "learning": {
-      "zh": "学习",
-      "en": "Learning"
-    },
-    "relation": {
-      "zh": "关系",
-      "en": "Relationships"
-    },
-    "trust": {
-      "zh": "委托与信任",
-      "en": "Delegation and trust"
-    },
-    "pace": {
-      "zh": "节奏",
-      "en": "Pace"
-    }
+    "work": {"zh": "工作", "en": "Work"},
+    "time": {"zh": "时间与效率", "en": "Time and efficiency"},
+    "learning": {"zh": "学习", "en": "Learning"},
+    "relation": {"zh": "关系", "en": "Relationships"},
+    "trust": {"zh": "委托与信任", "en": "Delegation and trust"},
+    "pace": {"zh": "节奏", "en": "Pace"}
   },
   "status": {
-    "green": {
-      "zh": "有研究支持",
-      "en": "Supported by research"
-    },
-    "orange": {
-      "zh": "支持与挑战并存",
-      "en": "Mixed evidence"
-    },
-    "blue": {
-      "zh": "机制推演",
-      "en": "Mechanism"
-    },
-    "white": {
-      "zh": "待检验",
-      "en": "Untested"
-    }
+    "green": {"zh": "有研究支持", "en": "Supported by research"},
+    "orange": {"zh": "证据有分歧", "en": "Mixed evidence"},
+    "blue": {"zh": "机制推演", "en": "Mechanism"},
+    "white": {"zh": "待检验", "en": "Untested"}
   },
   "cards": [
     {
-      "id": "01",
-      "section": "work",
-      "status": "green",
-      "ids": "P13 · P15 · M05",
+      "id": "01", "section": "work", "status": "green", "ids": "P13 · P15 · M05",
       "zh": {
         "title": "被挤掉的往往不是工作，是第一份工作。",
-        "basis": "斯坦福数字经济实验室用美国 ADP 工资数据发现：22–25 岁年轻人在 AI 高暴露职业中出现相对就业缺口（2025 年 8 月版约 13%），主要来自少招而不是裁员；同职业的资深员工没有同等缺口。",
-        "boundary": "这是美国数据和相对差异，不等于总体失业，也不能直接套用到其他国家；初级岗招聘回升会削弱这条判断。",
-        "quote": "世异则事异，事异则备变。",
-        "source": "《韩非子·五蠹》"
+        "basis": "美国 ADP 工资数据显示，22–25 岁的年轻人在 AI 高暴露职业里出现了相对就业缺口（2025 年 8 月版约 13%），主要是企业少招了人，不是裁了人；同一职业的资深员工没有出现同样的缺口。",
+        "boundary": "这是美国数据，看的是相对差异，不等于总体失业，也不能直接套到国内；如果初级岗招聘回升，这条判断要收回。",
+        "ref": "Brynjolfsson, Chandar, Chen，Canaries in the Coal Mine?，斯坦福数字经济实验室，2025"
       },
       "en": {
         "title": "AI squeezes out the first job before it squeezes out the job.",
-        "basis": "Stanford Digital Economy Lab, using US ADP payroll data, found a relative employment gap for workers aged 22–25 in highly AI-exposed occupations (about 13% in the August 2025 version), driven mainly by reduced hiring rather than layoffs. Experienced workers in the same occupations show no comparable gap.",
-        "boundary": "US data and a relative gap: not aggregate unemployment, and not directly transferable to other countries. A recovery in entry-level hiring would weaken it.",
-        "quote": "When the age changes, affairs change; when affairs change, preparations must change.",
-        "source": "Han Feizi, “The Five Vermin”"
+        "basis": "US ADP payroll data show a relative employment gap for workers aged 22–25 in highly AI-exposed occupations (about 13% in the August 2025 version), driven mainly by fewer hires rather than layoffs. Experienced workers in the same occupations show no comparable gap.",
+        "boundary": "US data and a relative gap: not aggregate unemployment, and not directly transferable elsewhere. If entry-level hiring recovers, withdraw the claim.",
+        "ref": "Brynjolfsson, Chandar, Chen, Canaries in the Coal Mine?, Stanford Digital Economy Lab, 2025"
       }
     },
     {
-      "id": "02",
-      "section": "work",
-      "status": "green",
-      "ids": "P07 · Role Scan",
+      "id": "02", "section": "work", "status": "green", "ids": "P07 · 岗位扫描",
       "zh": {
         "title": "AI 不裁掉你的岗位，它拆开你的岗位。",
-        "basis": "岗位由一组任务组成。能被完整写下来的任务先被拿走，剩下的关系和签字责任被重新打包。哈佛商学院与 BCG 的实验把这种不均匀称为“锯齿状的技术前沿”。",
-        "boundary": "任务深嵌在现场、长期关系或法律责任里时，拆分会慢得多。",
-        "quote": "依乎天理，批大郤，导大窾，因其固然。",
-        "source": "《庄子·养生主》庖丁解牛"
+        "basis": "一个岗位由很多项任务组成。能完整写成步骤的任务先被拿走，剩下的客户关系和签字责任会被重新打包。哈佛商学院和 BCG 的实验发现，AI 在同一份工作里有的任务很强、有的任务明显变差。",
+        "boundary": "任务深嵌在现场、长期关系或法律责任里时，拆分会慢很多。",
+        "ref": "Dell'Acqua 等，Navigating the Jagged Technological Frontier，哈佛商学院，2023"
       },
       "en": {
         "title": "AI does not cut your job. It takes it apart.",
-        "basis": "A job is a bundle of tasks. Tasks that can be fully written down go first; relationships and signed responsibility are repackaged. A Harvard Business School and BCG experiment called this unevenness the “jagged technological frontier”.",
+        "basis": "A job is a bundle of tasks. Tasks that can be written down as steps go first; client relationships and signed responsibility get repackaged. A Harvard Business School and BCG experiment found AI strong on some tasks within the same job and clearly worse on others.",
         "boundary": "Splitting is much slower when tasks are embedded in physical sites, long relationships or legal accountability.",
-        "quote": "Follow the natural structure, strike the great gaps, guide the blade through the hollows.",
-        "source": "Zhuangzi, Cook Ding carving the ox"
+        "ref": "Dell'Acqua et al., Navigating the Jagged Technological Frontier, Harvard Business School, 2023"
       }
     },
     {
-      "id": "03",
-      "section": "work",
-      "status": "blue",
-      "ids": "P07",
+      "id": "03", "section": "work", "status": "blue", "ids": "P07",
       "zh": {
-        "title": "被替代的不是“低端工作”，是“能被完整写下来的工作”。",
-        "basis": "冲击顺序按可写性排，不按体面程度排。MIT 经济学家奥托把哲学家波兰尼的这句话称为“波兰尼悖论”：说不出来的那部分，最难被自动化。",
+        "title": "被替代的不是“低端工作”，是能被完整写下来的工作。",
+        "basis": "冲击顺序看的是能不能写成规则，不是体不体面。很多工作里有说不清、只能靠经验判断的部分，这部分最难自动化，经济学里叫“波兰尼悖论”。",
         "boundary": "制度强制要求人到场或签字的岗位。",
-        "quote": "我们知道的，多于我们能说出来的。",
-        "source": "迈克尔·波兰尼，《默会的维度》"
+        "ref": "David Autor，Polanyi's Paradox and the Shape of Employment Growth，2014"
       },
       "en": {
         "title": "What gets replaced is not “low-end work” but work that can be fully written down.",
-        "basis": "Exposure follows writability, not prestige. MIT economist David Autor calls this Polanyi's paradox: what cannot be articulated is hardest to automate.",
+        "basis": "Exposure follows whether a task can be written as rules, not its prestige. The part of a job that people know but cannot articulate is the hardest to automate; economists call it Polanyi's paradox.",
         "boundary": "Roles where institutions require a person on site or a signature.",
-        "quote": "We can know more than we can tell.",
-        "source": "Michael Polanyi, The Tacit Dimension"
+        "ref": "David Autor, Polanyi's Paradox and the Shape of Employment Growth, 2014"
       }
     },
     {
-      "id": "04",
-      "section": "work",
-      "status": "blue",
-      "ids": "M05 · Fig. 2",
+      "id": "04", "section": "work", "status": "blue", "ids": "M05 · 图 2",
       "zh": {
         "title": "人工减半，总工时可能减少、不变，也可能翻倍。",
-        "basis": "价格降一半时，需求弹性为 0.5，总工时降到 0.71 倍；为 1 不变；为 2 翻倍。奥托等人的研究发现，2018 年美国约六成就业岗位的职称在 1940 年还不存在。",
-        "boundary": "需求已经饱和，或者降价没有传导给买方。这是思想实验，不是行业预测。",
-        "quote": "穷则变，变则通，通则久。",
-        "source": "《周易·系辞下》"
+        "basis": "关键看需求弹性。价格降一半时，弹性 0.5，总工时降到 0.71 倍；弹性 1，不变；弹性 2，翻倍。美国 2018 年约六成的就业岗位，职称在 1940 年还不存在。",
+        "boundary": "需求已经饱和，或者降价没有让利给买方。这是思想实验，不是行业预测。",
+        "ref": "Autor 等，New Frontiers: The Origins and Content of New Work, 1940–2018；本项目模型 M05"
       },
       "en": {
         "title": "Halve the labour per task, and total hours may fall, hold, or double.",
-        "basis": "If the price halves, total hours fall to 0.71 with demand elasticity 0.5, stay flat at 1, and double at 2. Autor and co-authors found that about 60% of US employment in 2018 was in job titles that did not exist in 1940.",
+        "basis": "It depends on demand elasticity. If the price halves, total hours fall to 0.71 at elasticity 0.5, stay flat at 1, and double at 2. About 60% of US employment in 2018 was in job titles that did not exist in 1940.",
         "boundary": "Saturated demand, or no price pass-through. A thought experiment, not an industry forecast.",
-        "quote": "When a way is exhausted, change; change brings passage; passage brings endurance.",
-        "source": "Book of Changes, Great Commentary"
+        "ref": "Autor et al., New Frontiers: The Origins and Content of New Work, 1940–2018; project model M05"
       }
     },
     {
-      "id": "05",
-      "section": "time",
-      "status": "green",
-      "ids": "P01 · P08 · D003",
+      "id": "05", "section": "time", "status": "green", "ids": "P01 · P08 · D003",
       "zh": {
         "title": "感觉变快，不等于真的变快。",
-        "basis": "METR 2025 年的随机对照实验：资深开源开发者在熟悉的大型代码库里使用 AI 后，实际耗时多约 19%，自己却估计快了约 20%。",
-        "boundary": "新项目、陌生语言或样板代码可能真的变快。2026 年的后续实验因开发者不愿进入“不用 AI”组而难以继续，测量本身正在变难。",
-        "quote": "欲速则不达，见小利则大事不成。",
-        "source": "《论语·子路》"
+        "basis": "一项随机对照实验里，资深开源开发者在自己熟悉的大型代码库中用 AI，实际多花了约 19% 的时间，自己却觉得快了约 20%。省下的打字时间，被提示、检查和返工吃掉了。",
+        "boundary": "新项目、陌生语言或重复性代码可能真的变快。2026 年的后续实验因为开发者不愿意进“不用 AI”组而做不下去，测量本身也在变难。",
+        "ref": "METR，Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity，2025"
       },
       "en": {
         "title": "Feeling faster is not being faster.",
-        "basis": "In METR's 2025 randomized trial, experienced open-source developers working in large codebases they knew took about 19% longer with AI, while estimating they had been about 20% faster.",
-        "boundary": "Greenfield work, unfamiliar languages or boilerplate may genuinely speed up. A 2026 follow-up struggled because developers would not join the no-AI group: measurement itself is getting harder.",
-        "quote": "Haste does not bring arrival; small gains block great affairs.",
-        "source": "Analects, Zilu"
+        "basis": "In a randomized trial, experienced open-source developers working in large codebases they knew took about 19% longer with AI, yet felt about 20% faster. Time saved typing went into prompting, checking and rework.",
+        "boundary": "Greenfield work, unfamiliar languages or boilerplate may genuinely speed up. A 2026 follow-up stalled because developers would not join the no-AI group: measurement itself is getting harder.",
+        "ref": "METR, Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity, 2025"
       }
     },
     {
-      "id": "06",
-      "section": "time",
-      "status": "blue",
-      "ids": "P01 · D003",
+      "id": "06", "section": "time", "status": "blue", "ids": "P01 · D003",
       "zh": {
         "title": "省下的时间，不一定归你。",
-        "basis": "1930 年，凯恩斯预言他的孙辈每周只需工作 15 小时。生产率确实大幅提高了，工作时间却没有同比例下降。执行变快以后，核验和追加任务可能把节省吸收掉。",
-        "boundary": "本人能决定这段时间怎么用的时候。",
-        "quote": "吾生也有涯，而知也无涯。",
-        "source": "《庄子·养生主》"
+        "basis": "1930 年凯恩斯预测，他孙辈那一代每周只需工作 15 小时。后来生产率涨了很多倍，工时并没有同比例下降。执行变快以后，检查和新增任务常常把省下的时间又填满。",
+        "boundary": "你自己能决定这段时间怎么用的时候。",
+        "ref": "Keynes，Economic Possibilities for our Grandchildren，1930"
       },
       "en": {
         "title": "Time saved is not necessarily yours.",
-        "basis": "In 1930 Keynes predicted his grandchildren would work fifteen hours a week. Productivity rose enormously; working hours did not fall in proportion. Faster execution can be absorbed by checking and additional tasks.",
+        "basis": "In 1930 Keynes predicted his grandchildren's generation would work fifteen hours a week. Productivity multiplied; working hours did not fall in proportion. Faster execution is often refilled by checking and new tasks.",
         "boundary": "When you decide how the saved time is used.",
-        "quote": "My life has a limit, but knowledge has none.",
-        "source": "Zhuangzi, “The Secret of Caring for Life”"
+        "ref": "Keynes, Economic Possibilities for our Grandchildren, 1930"
       }
     },
     {
-      "id": "07",
-      "section": "time",
-      "status": "blue",
-      "ids": "M08",
+      "id": "07", "section": "time", "status": "blue", "ids": "M08",
       "zh": {
         "title": "生成单价降 90%，总账可能更贵。",
-        "basis": "1865 年，经济学家杰文斯发现蒸汽机越省煤，英国烧掉的煤反而越多。用得便宜就会用得更多，核验成本也不会跟着降：单价从 1 降到 0.1，任务量从 100 涨到 1000，总额从 120 变成 300。",
-        "boundary": "任务量没有扩张时，单价下降会直接体现为总成本下降。",
-        "quote": "五色令人目盲，五音令人耳聋。",
-        "source": "《道德经》第十二章"
+        "basis": "便宜了就会用得更多，检查的成本也不会跟着降。举个算术例子：单价从 1 降到 0.1，任务量从 100 涨到 1000，总花费从 120 变成 300。19 世纪蒸汽机越省煤、英国烧煤反而越多，是同一个道理。",
+        "boundary": "用量没有跟着涨的时候，单价下降就是真省钱。",
+        "ref": "Jevons，The Coal Question，1865；本项目模型 M08"
       },
       "en": {
         "title": "Cut the unit price of generation by 90%, and the total bill may rise.",
-        "basis": "In 1865 Jevons observed that more efficient steam engines led Britain to burn more coal, not less. Cheaper use invites more use, and checking costs do not fall with it: unit cost 1 to 0.1, volume 100 to 1,000, total 120 to 300.",
-        "boundary": "Without volume growth, a lower unit price simply lowers the total.",
-        "quote": "The five colours blind the eye; the five tones deafen the ear.",
-        "source": "Daodejing, chapter 12"
+        "basis": "Cheaper use invites more use, and checking costs do not fall with it. Worked example: unit cost 1 to 0.1, volume 100 to 1,000, total 120 to 300. More efficient steam engines led Britain to burn more coal for the same reason.",
+        "boundary": "If volume does not grow, a lower unit price is a real saving.",
+        "ref": "Jevons, The Coal Question, 1865; project model M08"
       }
     },
     {
-      "id": "08",
-      "section": "learning",
-      "status": "green",
-      "ids": "6.5 · M07",
+      "id": "08", "section": "learning", "status": "green", "ids": "6.5 · M07",
       "zh": {
         "title": "刷题时 AI 用得越顺，考试可能越差。",
-        "basis": "沃顿商学院 Bastani 等人在 PNAS 发表的高中数学现场实验：直接给答案的 AI 让练习成绩提高 48%，闭卷考试却比对照组低 17%；改成只给提示，负效应消失。",
-        "boundary": "单一学科、单一实验；工具设计不同，结果会不同。关键不在用不用 AI，在于它替你练了，还是陪你练。",
-        "quote": "学而不思则罔，思而不学则殆。",
-        "source": "《论语·为政》"
+        "basis": "一项约 1000 名高中生参加的数学现场实验：直接给答案的 AI，让练习成绩提高 48%，闭卷考试却比没用 AI 的学生低 17%；换成只给提示、不给答案的版本，负面影响消失了。",
+        "boundary": "单一学科、单一实验，工具设计不同结果就不同。关键是 AI 替你练了，还是陪你练。",
+        "ref": "Bastani 等，Generative AI without guardrails can harm learning，PNAS，2025"
       },
       "en": {
         "title": "The smoother AI makes practice, the worse the exam may go.",
-        "basis": "In a high-school maths field experiment published in PNAS by Bastani and colleagues at Wharton, an answer-giving AI raised practice scores by 48% but lowered closed-book exam scores by 17%; a hint-only tutor removed the harm.",
-        "boundary": "One subject, one experiment; tool design changes the outcome. What matters is whether AI practises for you or with you.",
-        "quote": "Learning without thought is lost; thought without learning is perilous.",
-        "source": "Analects, Weizheng"
+        "basis": "In a maths field experiment with about 1,000 high-school students, an answer-giving AI raised practice scores by 48% but closed-book exam scores were 17% lower than for students without AI; a hint-only version removed the harm.",
+        "boundary": "One subject, one experiment; design changes the result. What matters is whether AI practises for you or with you.",
+        "ref": "Bastani et al., Generative AI without guardrails can harm learning, PNAS, 2025"
       }
     },
     {
-      "id": "09",
-      "section": "learning",
-      "status": "blue",
-      "ids": "LC-M01 · LC-M02",
+      "id": "09", "section": "learning", "status": "blue", "ids": "LC-M01 · LC-M02",
       "zh": {
         "title": "学不完新工具，未必是你的问题。",
-        "basis": "该看的是有效使用窗口，而不是发布频率。版本操作学到够用就行，换了工具还能带走的，是数据、测试、流程和判断。",
-        "boundary": "工具已经稳定、窗口足够长的领域。",
-        "quote": "以有涯随无涯，殆已！",
-        "source": "《庄子·养生主》"
+        "basis": "判断一个工具值不值得深学，看它在你的任务里能用多久，而不是看它多久发一次新版本。界面操作学到够用就行，换了工具还能带走的，是数据、测试方法、流程和判断。",
+        "boundary": "工具已经稳定、能用很多年的领域。",
+        "ref": "本项目《学习时钟》专题"
       },
       "en": {
         "title": "Failing to keep up with every tool may not be your fault.",
-        "basis": "Judge a tool by its useful window, not its release cadence. Learn the interface until it is enough; what survives a change of tools is data, tests, process and judgment.",
-        "boundary": "Mature domains where tools are stable and windows are long.",
-        "quote": "To pursue the limitless with the limited is perilous.",
-        "source": "Zhuangzi, “The Secret of Caring for Life”"
+        "basis": "Whether a tool is worth deep learning depends on how long it stays useful for your task, not how often it ships a new version. Learn the interface until it is enough; what survives a change of tools is data, testing, process and judgment.",
+        "boundary": "Mature domains where tools stay useful for years.",
+        "ref": "Project extension: Learning Clocks"
       }
     },
     {
-      "id": "10",
-      "section": "learning",
-      "status": "white",
-      "ids": "LC-H02 · P13",
+      "id": "10", "section": "learning", "status": "white", "ids": "LC-H02 · P13",
       "zh": {
         "title": "企业要你学 AI，却不给你学的时间。",
-        "basis": "如果培训、试错和迁移都由员工在私人时间承担，组织的低成本升级就伴随着个人的高成本。诺贝尔经济学奖得主阿西莫格鲁与约翰逊在《权力与进步》中指出，技术收益怎样分配，取决于谁有议价能力。",
-        "boundary": "提供带薪学习时间和稳定流程的组织。这条是待检验的假说。",
-        "quote": "十年之计，莫如树木；终身之计，莫如树人。",
-        "source": "《管子·权修》"
+        "basis": "培训、试错和迁移如果都压在员工的下班时间里，公司升级的成本就转到了个人身上。技术带来的好处怎么分，取决于谁更有议价能力。",
+        "boundary": "提供带薪学习时间和稳定流程的公司。这一条还是待检验的假说。",
+        "ref": "Acemoglu、Johnson，Power and Progress，2023；本项目假说 LC-H02"
       },
       "en": {
         "title": "Employers want you to learn AI but do not give you time to learn it.",
-        "basis": "When training, trial and migration happen on employees' own time, a cheap upgrade for the organisation is an expensive one for the person. In Power and Progress, Nobel laureates Acemoglu and Johnson argue that who gains from technology depends on bargaining power.",
-        "boundary": "Organisations that provide paid learning time and stable processes. This is an untested hypothesis.",
-        "quote": "For ten years, plant trees; for a lifetime, cultivate people.",
-        "source": "Guanzi, “On Building Power”"
+        "basis": "When training, trial and migration happen after hours, the cost of the company's upgrade moves onto the employee. How the gains from technology are shared depends on bargaining power.",
+        "boundary": "Companies that provide paid learning time and stable processes. Still an untested hypothesis.",
+        "ref": "Acemoglu and Johnson, Power and Progress, 2023; project hypothesis LC-H02"
       }
     },
     {
-      "id": "11",
-      "section": "relation",
-      "status": "orange",
-      "ids": "6.6 · Fig. 4a · P11",
+      "id": "11", "section": "relation", "status": "orange", "ids": "6.6 · P11",
       "zh": {
-        "title": "陪伴能止痛，不一定能治孤独。",
-        "basis": "短期实验显示 AI 陪伴能降低孤独感；MIT Media Lab 与 OpenAI 的随机对照实验发现，高强度使用者的情感依赖更高、幸福感更低。MIT 教授雪莉·特克尔早在 2011 年就提出了这个忧虑。",
-        "boundary": "因果方向很难识别，原本孤独的人本来就更爱用；对缺少支持的人，它可能是有价值的补充。",
-        "quote": "我们对技术期待得更多，对彼此期待得更少。",
-        "source": "雪莉·特克尔，《群体性孤独》"
+        "title": "AI 陪伴能缓解孤独，不一定能解决孤独。",
+        "basis": "短期实验显示，AI 陪伴能让人感觉被倾听，孤独感下降；但 MIT Media Lab 和 OpenAI 的随机对照实验也发现，用得越重的人，情感依赖越高、整体状态越差。",
+        "boundary": "因果方向很难分清，本来孤独的人就更爱用；对身边缺少支持的人，它可能确实是有用的补充。",
+        "ref": "Fang 等，MIT Media Lab 与 OpenAI，2025"
       },
       "en": {
-        "title": "Companionship can relieve the pain without curing the loneliness.",
-        "basis": "Short-term studies find AI companions reduce loneliness; an MIT Media Lab and OpenAI randomized trial found heavier users more emotionally dependent and less well. MIT's Sherry Turkle voiced this concern in 2011.",
-        "boundary": "Causality is hard to identify: lonely people use more. For people without support it can be a valuable supplement.",
-        "quote": "We expect more from technology and less from each other.",
-        "source": "Sherry Turkle, Alone Together"
+        "title": "AI companionship can ease loneliness without solving it.",
+        "basis": "Short-term studies find AI companions make people feel heard and less lonely; an MIT Media Lab and OpenAI randomized trial also found that heavier users became more emotionally dependent and worse off overall.",
+        "boundary": "Causality is hard to separate: lonely people use more. For people without support around them it can be a useful supplement.",
+        "ref": "Fang et al., MIT Media Lab and OpenAI, 2025"
       }
     },
     {
-      "id": "12",
-      "section": "relation",
-      "status": "blue",
-      "ids": "P06",
+      "id": "12", "section": "relation", "status": "blue", "ids": "P06",
       "zh": {
-        "title": "能理解你是能力，愿意为你放弃收益是激励。",
-        "basis": "AI 的能力会进步，但它和你的利益是否一致，不会随能力自动进步。要问三件事：谁设定了它的目标？谁在为它的答案付钱？你能不能带着自己的一切走开？",
-        "boundary": "激励和你一致的服务，比如由你付费、只对你负责的顾问。",
-        "quote": "天下熙熙，皆为利来；天下攘攘，皆为利往。",
-        "source": "《史记·货殖列传》"
+        "title": "AI 能理解你，不代表它站在你这边。",
+        "basis": "理解你的处境是能力，愿意为你的利益放弃收入是激励，这两件事不会一起进步。用之前可以先问三句：谁设定了它的目标？谁在为它的回答付钱？你能不能带着自己的数据随时离开？",
+        "boundary": "由你付费、只对你负责的服务，激励和你更一致。",
+        "ref": "本项目原则 P06（目标差异）"
       },
       "en": {
-        "title": "Understanding you is capability. Giving up revenue for you is incentive.",
-        "basis": "AI capability improves; alignment with your interests does not improve automatically with it. Ask three questions: who set its goals, who pays for its answers, and can you walk away with everything that is yours?",
-        "boundary": "Services whose incentives match yours, such as an adviser you pay and who answers only to you.",
-        "quote": "The whole world bustles, all coming for profit; the whole world jostles, all going for profit.",
-        "source": "Sima Qian, Records of the Grand Historian"
+        "title": "Understanding you does not mean being on your side.",
+        "basis": "Understanding your situation is capability; giving up revenue for your interests is incentive, and the two do not improve together. Ask three questions: who set its goals, who pays for its answers, and can you leave with your data at any time?",
+        "boundary": "Services you pay for and that answer only to you have better-aligned incentives.",
+        "ref": "Project principle P06 (diverging goals)"
       }
     },
     {
-      "id": "13",
-      "section": "trust",
-      "status": "blue",
-      "ids": "P14 · M04 · 6.2",
+      "id": "13", "section": "trust", "status": "blue", "ids": "P14 · M04",
       "zh": {
         "title": "Agent 越能干，能叫停它的人越值钱。",
-        "basis": "审核要真正有效，得同时有信息、时间、能力和停止权，缺一项就只是形式签字。普林斯顿的纳拉亚南与卡普尔把 AI 看作“普通技术”：真正决定影响的，是部署、制度和控制方式。",
-        "boundary": "低风险、可撤销的任务不需要强监督。",
-        "quote": "居安思危，思则有备，有备无患。",
-        "source": "《左传·襄公十一年》"
+        "basis": "人工审核要真起作用，得同时具备四样东西：看得到信息、有时间看、有能力判断、有权力叫停。少一样，签字就只是走流程。",
+        "boundary": "低风险、出错可以撤回的任务，不需要这么重的监督。",
+        "ref": "Narayanan、Kapoor，AI as Normal Technology，2025；本项目模型 M04"
       },
       "en": {
         "title": "The more capable the agent, the more valuable whoever can stop it.",
-        "basis": "Oversight works only with information, time, competence and the power to halt; missing any one leaves a formal signature. Princeton's Narayanan and Kapoor describe AI as a “normal technology” whose impact depends on deployment, institutions and control.",
-        "boundary": "Low-stakes, reversible tasks need little oversight.",
-        "quote": "In safety, think of danger; thinking brings preparation; preparation leaves no disaster.",
-        "source": "Zuo Zhuan, Duke Xiang year 11"
+        "basis": "Human review only works with four things at once: access to the information, time to look, competence to judge and authority to halt. Missing any one, a signature is just procedure.",
+        "boundary": "Low-stakes tasks whose errors can be reversed do not need heavy oversight.",
+        "ref": "Narayanan and Kapoor, AI as Normal Technology, 2025; project model M04"
       }
     },
     {
-      "id": "14",
-      "section": "trust",
-      "status": "blue",
-      "ids": "P14 · V099",
+      "id": "14", "section": "trust", "status": "blue", "ids": "P14 · V099",
       "zh": {
         "title": "一人公司不是一个人干完所有活，是一个人扛下所有风险。",
-        "basis": "工具让一个人能做以前一个团队的事，但签字、赔付、客户关系和现金流仍然只能落在这个人身上。",
-        "boundary": "有平台担保、保险或稳定的合作方分担风险时。",
-        "quote": "君子生非异也，善假于物也。",
-        "source": "《荀子·劝学》"
+        "basis": "工具能让一个人做完以前一个团队的事，但签字、赔付、客户关系和现金流，最后都只能落在这个人身上。",
+        "boundary": "有平台担保、保险或者稳定的合作方一起分担时。",
+        "ref": "本项目原则 P14（责任需要与信息、能力及权力配套）"
       },
       "en": {
         "title": "A one-person company does not mean one person does all the work. It means one person carries all the risk.",
-        "basis": "Tools let one person do what a team once did, but signatures, liability, client relationships and cash flow still land on that person.",
+        "basis": "Tools let one person finish what a team once did, but signatures, liability, client relationships and cash flow still land on that one person.",
         "boundary": "When platforms, insurance or stable partners share the risk.",
-        "quote": "The gentleman is not different by birth; he is good at making use of things.",
-        "source": "Xunzi, “An Exhortation to Learning”"
+        "ref": "Project principle P14 (responsibility needs information, capability and power)"
       }
     },
     {
-      "id": "15",
-      "section": "trust",
-      "status": "green",
-      "ids": "P10 · 6.4",
+      "id": "15", "section": "trust", "status": "green", "ids": "P10 · 6.4",
       "zh": {
         "title": "内容越便宜，“谁说的、怎么来的”越值钱。",
-        "basis": "中国《人工智能生成合成内容标识办法》自 2025 年 9 月 1 日起施行，欧盟 AI 法案也规定了透明度义务，C2PA 内容凭证正在推广。",
-        "boundary": "截图和转码会抹掉元数据；信任也可能转向长期关系，而不是技术标签。",
-        "quote": "夫市之无虎明矣，然而三人言而成虎。",
-        "source": "《战国策·魏策二》"
+        "basis": "国内《人工智能生成合成内容标识办法》从 2025 年 9 月 1 日起施行，欧盟 AI 法案也有透明度要求，C2PA 内容凭证正在推广。来源信息正在变成基础设施。",
+        "boundary": "截图、转码会抹掉元数据；信任也可能更多落在长期关系上，而不是技术标签。",
+        "ref": "《人工智能生成合成内容标识办法》，2025；GB 45438-2025；C2PA"
       },
       "en": {
         "title": "The cheaper content becomes, the more “who said it, and how was it made” is worth.",
-        "basis": "China's Measures for Labelling AI-Generated Synthetic Content took effect on 1 September 2025; the EU AI Act sets transparency duties; C2PA content credentials are spreading.",
-        "boundary": "Screenshots and transcoding strip metadata; trust may move to long relationships rather than labels.",
-        "quote": "There is plainly no tiger in the market, yet when three people say so, there is a tiger.",
-        "source": "Strategies of the Warring States, Wei"
+        "basis": "China's Measures for Labelling AI-Generated Synthetic Content took effect on 1 September 2025; the EU AI Act sets transparency duties; C2PA content credentials are spreading. Provenance is becoming infrastructure.",
+        "boundary": "Screenshots and transcoding strip metadata; trust may rest more on long relationships than on labels.",
+        "ref": "Measures for Labelling AI-Generated Synthetic Content, 2025; GB 45438-2025; C2PA"
       }
     },
     {
-      "id": "16",
-      "section": "pace",
-      "status": "green",
-      "ids": "P15",
+      "id": "16", "section": "pace", "status": "green", "ids": "P15",
       "zh": {
         "title": "AI 的速度，最终要等电网的速度。",
-        "basis": "国际能源署预计，到 2030 年全球数据中心用电约 945 太瓦时，约为 2024 年的两倍。数据中心几年就能建成，输电和变电设施往往要更久。",
+        "basis": "国际能源署预计，2030 年全球数据中心用电约 945 太瓦时，大约是 2024 年的两倍。数据中心几年就能建好，输电和变电设施往往要更久。",
         "boundary": "能效突破或分布式能源可能缓解这个约束。",
-        "quote": "我们总是高估技术的短期影响，低估它的长期影响。",
-        "source": "阿马拉定律"
+        "ref": "国际能源署，Energy and AI，2025"
       },
       "en": {
         "title": "AI's pace ultimately waits for the grid.",
-        "basis": "The International Energy Agency projects global data-centre electricity use of about 945 TWh by 2030, roughly double 2024. Data centres go up in a few years; transmission and substations often take longer.",
+        "basis": "The International Energy Agency projects global data-centre electricity use of about 945 TWh in 2030, roughly double 2024. Data centres go up in a few years; transmission and substations often take longer.",
         "boundary": "Efficiency breakthroughs or distributed energy could relax the constraint.",
-        "quote": "We overestimate the effect of a technology in the short run and underestimate it in the long run.",
-        "source": "Amara's law"
+        "ref": "International Energy Agency, Energy and AI, 2025"
       }
     }
   ]

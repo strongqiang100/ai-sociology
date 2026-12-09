@@ -5,12 +5,12 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## Ink & Seal redesign and full bilingual edition - 2026-12-09
+## Minimal redesign and full bilingual edition - 2026-12-09
 
-- New visual language "Ink & Seal" (`assets/DESIGN.md`): woodblock-book frame, fish-tail mark, intaglio seal, vertical classical quotation; all images rendered from code by `scripts/render_visuals.py` (replaces `render_cover.py`).
-- New hero banners and social previews in Chinese and English, light and dark; eight section headers per language.
-- Sixteen judgment cards now generated from a single bilingual source (`cards/cards.json`) as 1080×1350 images and two pages; each card pairs a classical text with modern research.
-- READMEs rewritten in both languages around "ancient and modern in dialogue", 2026 technology trends and the evidence tracker; restored the author section with an ink-duotone halftone plate made from the original photograph.
+- Plain, minimal visuals (`assets/DESIGN.md`): text-only hero banners and social previews in Chinese and English (light and dark), no frames, seals or decorative quotations; all images rendered by `scripts/render_visuals.py` (replaces `render_cover.py`).
+- Sixteen judgment cards generated from one bilingual source (`cards/cards.json`): judgment, basis, failure condition and research source on each card.
+- READMEs rewritten in both languages in plain language, with a 2026 changes-and-evidence section and a short list of key references.
+- Author section restored with a lightly retouched black-and-white photo and a corrected description of the author's background; the same correction applied to the main expert's self-introduction.
 - Full bilingual documentation: Chinese versions of docs 01–09 (`docs/zh/`), English versions of the evidence tracker, predictions and prompts; Agent Skills install section added to `docs/06-install.md`.
 - Unified official asset names (焦虑分离, 核真, 两年后) across pages.
 
