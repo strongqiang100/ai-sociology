@@ -1,5 +1,7 @@
 # 05 · Skills
 
+[简体中文](zh/05-skills.md)
+
 [← The roundtable](04-roundtable.md) · [Documentation index](README.md) · [Next: Install →](06-install.md)
 
 ---
@@ -31,7 +33,7 @@ So skills contain **no persona and no avatar in the package** — only procedure
 | **Anxiety Decomposition** | `ai-sociology-anxiety-decomp` | I am anxious / I am afraid | 4 |
 | **Role Scan** | `ai-sociology-role-scan` | How safe is my job? | 4 |
 
-The last three map one-to-one onto roundtable seats (Zhen Ben Zhen, Guan Zhi Ren, Jiang Guan Lan).
+Three of them (Where Humans Stand, Human Constants, Social Stratification) map one-to-one onto roundtable seats (Zhen Ben Zhen, Guan Zhi Ren, Jiang Guan Lan).
 **Skills and experts are two delivery forms of the same framework** — one can be summoned, the other
 runs automatically inside any conversation.
 

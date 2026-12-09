@@ -1,5 +1,7 @@
 # 01 · Getting started
 
+[简体中文](zh/01-getting-started.md)
+
 [← Documentation index](README.md) · [Next: The framework →](02-framework.md)
 
 ---

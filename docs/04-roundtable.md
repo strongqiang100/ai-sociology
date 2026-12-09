@@ -1,5 +1,7 @@
 # 04 · The roundtable
 
+[简体中文](zh/04-roundtable.md)
+
 [← Experts](03-experts.md) · [Documentation index](README.md) · [Next: Skills →](05-skills.md)
 
 ---

@@ -1,5 +1,7 @@
 # 02 · The framework
 
+[简体中文](zh/02-framework.md)
+
 [Theoretical foundations](../theory/README.md) · [Evidence and research methods](../theory/05-research-protocol.en.md). The applied modules below explore specific topics and situations.
 
 [← Getting started](01-getting-started.md) · [Documentation index](README.md) · [Next: Experts →](03-experts.md)

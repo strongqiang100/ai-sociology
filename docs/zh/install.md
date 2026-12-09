@@ -50,7 +50,7 @@ Copy-Item -Recurse skills\* "$HOME\.claude\skills\"
 安装后直接用自然语言提问即可触发，例如：
 
 - "我做电商客服三年，会被 AI 替代吗？" → 岗位扫描
-- "最近总是很焦虑，但说不清怕什么" → 焦虑拆解
+- "最近总是很焦虑，但说不清怕什么" → 焦虑分离
 - "这条新闻说某某工作两年内消失，靠谱吗？" → 变量盘查
 
 ## 二、安装专家（WorkBuddy / CodeBuddy）
@@ -67,7 +67,7 @@ Copy-Item -Recurse skills\* "$HOME\.claude\skills\"
 |---|---|
 | [变量盘查](../../skills/ai-sociology-variable-audit) | 这件事真的会发生吗？ |
 | [岗位扫描](../../skills/ai-sociology-role-scan) | 我的工作还安全吗？哪部分反而会涨价？ |
-| [焦虑拆解](../../skills/ai-sociology-anxiety-decomp) | 我到底在焦虑什么？ |
+| [焦虑分离](../../skills/ai-sociology-anxiety-decomp) | 我到底在焦虑什么？ |
 | [人的位置](../../skills/ai-sociology-human-position) | AI 时代人还有什么价值？ |
 | [人性常量](../../skills/ai-sociology-human-nature) | 欲望、比较和羞耻会怎样变化？ |
 | [社会分层](../../skills/ai-sociology-social-strata) | 谁先受益，谁承担代价？ |

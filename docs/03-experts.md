@@ -1,5 +1,7 @@
 # 03 · Experts
 
+[简体中文](zh/03-experts.md)
+
 [← The framework](02-framework.md) · [Documentation index](README.md) · [Next: The roundtable →](04-roundtable.md)
 
 ---

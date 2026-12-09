@@ -1,6 +1,58 @@
 # 06 · Install
 
+[简体中文](zh/install.md)
+
 [← Skills](05-skills.md) · [Documentation index](README.md) · [Next: FAQ →](07-faq.md)
+
+---
+
+## Agent Skills clients
+
+The six skills in [`skills/`](../skills) follow the [Agent Skills](https://agentskills.io) open standard. Each skill is a
+folder containing a `SKILL.md`; copy it into your client's skills directory.
+
+```bash
+git clone https://github.com/strongqiang100/ai-sociology.git
+cd ai-sociology
+```
+
+Then pick the target directory for your client:
+
+| Client | Personal directory (all projects) | Project directory (current project only) |
+| :--- | :--- | :--- |
+| Shared convention | `~/.agents/skills/` | `.agents/skills/` |
+| Claude Code | `~/.claude/skills/` | `.claude/skills/` |
+| Gemini CLI | `~/.gemini/skills/` | `.gemini/skills/` |
+| Cursor | — | `.cursor/skills/` |
+
+```bash
+# Example: install all six skills into the Claude Code personal directory
+mkdir -p ~/.claude/skills
+cp -r skills/* ~/.claude/skills/
+```
+
+Windows PowerShell:
+
+```powershell
+New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null
+Copy-Item -Recurse skills\* "$HOME\.claude\skills\"
+```
+
+> [!NOTE]
+> Directory conventions may change between client versions; follow each client's official documentation.
+> Extension fields in `SKILL.md`, such as `display_name` and `description_zh`, are usually ignored by
+> standard clients. We have not tested every client; if a skill fails to load, please
+> [open an issue](https://github.com/strongqiang100/ai-sociology/issues/new/choose).
+
+After installing, just ask in plain language, for example:
+
+- "I've worked in e-commerce customer service for three years. Will AI replace me?" → Role Scan
+- "I've been anxious lately but can't say what I'm afraid of" → Anxiety Decomposition
+- "This article says some job will disappear within two years. Is that credible?" → Variable Audit
+
+No installation at all? Use the [copy-paste prompts](../prompts/README.en.md).
+
+The rest of this page covers WorkBuddy / CodeBuddy experts, expert teams and skills.
 
 ---
 

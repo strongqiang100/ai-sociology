@@ -1,6 +1,6 @@
 # 公开预测追踪
 
-[← 返回首页](README.md) · [2026 证据追踪](evidence/2026.md) · [16 张判断卡](cards/README.md)
+[English](predictions.en.md) · [← 返回首页](README.md) · [2026 证据追踪](evidence/2026.md) · [16 张判断卡](cards/README.md)
 
 **没有证伪条件的预测只是立场。** 这里记录本项目公开写下的预测，每条都有判据、复查时间和"出现什么说明我们错了"。
 

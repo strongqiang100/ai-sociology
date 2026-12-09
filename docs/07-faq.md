@@ -1,5 +1,7 @@
 # 07 · FAQ
 
+[简体中文](zh/07-faq.md)
+
 [← Install](06-install.md) · [Documentation index](README.md) · [Next: Roadmap →](08-roadmap.md)
 
 ---

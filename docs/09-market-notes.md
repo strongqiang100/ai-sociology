@@ -1,5 +1,7 @@
 # 09 · Market notes
 
+[简体中文](zh/09-market-notes.md)
+
 [← Roadmap](08-roadmap.md) · [Documentation index](README.md)
 
 ---

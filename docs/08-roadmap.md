@@ -1,5 +1,7 @@
 # 08 · Roadmap
 
+[简体中文](zh/08-roadmap.md)
+
 [← FAQ](07-faq.md) · [Documentation index](README.md) · [Next: Market notes →](09-market-notes.md)
 
 ---
