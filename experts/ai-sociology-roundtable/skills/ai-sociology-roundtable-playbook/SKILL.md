@@ -5,6 +5,8 @@ description: The AI Sociology Roundtable's shared method — the six seats and w
 
 # AI社会学 · 圆桌 · 方法与规程
 
+**简体中文** · [English](SKILL.en.md)
+
 > 一张桌子，六个学科席位。**每个人只看一件事，但看得很深。**
 
 ## 为什么要分席位

@@ -5,6 +5,8 @@ description: The variable-mapping method — the eight-question checklist, the t
 
 # 变量盘查 · 方法与清单
 
+**简体中文** · [English](SKILL.en.md)
+
 ## 一句话方法
 
 **别问"会不会"，问"取决于哪几个变量"。**

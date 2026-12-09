@@ -25,14 +25,14 @@
 
 | 资产 | 标识符 | 类型 | 最适合 |
 | :--- | :--- | :--- | :--- |
-| **AI社会学** | `ai-sociology` | 专家 | 完整体系。问题很宽，或者需要推演链时用 |
-| **AI社会学 · 圆桌** | `ai-sociology-roundtable` | 专家团 | 需要同时从几个角度看的难题 |
-| **变量局** | `ai-sociology-variables` | 专家 | “这件事会发生吗？”“现在开始还来得及吗？” |
-| **拆岗** | `ai-sociology-jobs` | 专家 | “我的工作安全吗？”“要不要转行？” |
-| **问对** | `ai-sociology-learn` | 专家 | “我学着学着总卡住。”“该练什么？” |
-| **核真** | `ai-sociology-verify` | 专家 | “这个说法值得信吗？” |
-| **两年后** | `ai-sociology-forecast` | 专家 | “未来两年我该相信什么？” |
-| **记住** | `ai-sociology-attention` | 专家 | “为什么好内容看完什么也没留下？” |
+| [**AI社会学**](../../experts/ai-sociology/README.md) | `ai-sociology` | 专家 | 完整体系。问题很宽，或者需要推演链时用 |
+| [**AI社会学 · 圆桌**](../../experts/ai-sociology-roundtable/README.md) | `ai-sociology-roundtable` | 专家团 | 需要同时从几个角度看的难题 |
+| [**变量局**](../../experts/ai-sociology-variables/README.md) | `ai-sociology-variables` | 专家 | “这件事会发生吗？”“现在开始还来得及吗？” |
+| [**拆岗**](../../experts/ai-sociology-jobs/README.md) | `ai-sociology-jobs` | 专家 | “我的工作安全吗？”“要不要转行？” |
+| [**问对**](../../experts/ai-sociology-learn/README.md) | `ai-sociology-learn` | 专家 | “我学着学着总卡住。”“该练什么？” |
+| [**核真**](../../experts/ai-sociology-verify/README.md) | `ai-sociology-verify` | 专家 | “这个说法值得信吗？” |
+| [**两年后**](../../experts/ai-sociology-forecast/README.md) | `ai-sociology-forecast` | 专家 | “未来两年我该相信什么？” |
+| [**记住**](../../experts/ai-sociology-attention/README.md) | `ai-sociology-attention` | 专家 | “为什么好内容看完什么也没留下？” |
 
 ### 怎么选
 

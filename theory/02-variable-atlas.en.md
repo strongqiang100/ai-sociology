@@ -1,5 +1,7 @@
 # Volume II · Variable atlas
 
+[简体中文](02-variable-atlas.zh-CN.md) · **English** · [Theory index](README.md)
+
 128 constructs across 16 domains.
 
 Each entry supplies a definition, candidate measurement and conditional trajectory. These are not 128 independent natural quantities: some are institutions, relations, states or normative judgments. Proxies need study-specific validation and must not be casually added into a single sociology score. Specify time, population, task and comparison baseline first.

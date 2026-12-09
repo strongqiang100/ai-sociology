@@ -5,6 +5,8 @@ description: The working frame for the 任重之 seat of the AI Sociology Roundt
 
 # 职业结构与责任判断 · 席位框架（任重之）
 
+**简体中文** · [English](SKILL.en.md)
+
 > **只做一件事，但做到深处。** 圆桌的深度来自强制分工，不来自每个人都会说一点。
 
 ## 我这一席只负责

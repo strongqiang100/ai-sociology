@@ -3,7 +3,7 @@
 
 Outputs
   assets/hero-{zh,en}-{light,dark}.jpg   README banners
-  assets/social-preview-{zh,en}.png      GitHub social preview
+  assets/social-preview.png              GitHub social preview (bilingual)
   assets/author.jpg                      author photo (needs --portrait)
   cards/img/{zh,en}/NN.jpg               judgment cards
   cards/README.md, cards/README.en.md    card pages generated from cards/cards.json
@@ -98,13 +98,14 @@ def block(d, x, y, text, font, width, fill, leading):
 
 
 # ---------------------------------------------------------------- hero
+# Every banner is bilingual so the first screen works for both Chinese and English readers.
 HERO = {
-    "zh": dict(title="AI社会学", sub="看 AI 的变化，找人的位置",
-               line="AI 让很多事变快、变便宜之后，人的时间、工作、关系和机会会怎样变化。",
-               foot="16 项原则 · 128 个变量 · 64 条推演 · 8 个模型 · 16 张判断卡 · 中英双语"),
-    "en": dict(title="AI Sociology", sub="Watch how AI changes. Find where people stand.",
-               line="As AI makes more things faster and cheaper, what happens to people's time, work, relationships and opportunities?",
-               foot="16 principles · 128 variables · 64 derivations · 8 models · 16 judgment cards · Chinese and English"),
+    "zh": dict(title="AI社会学", alt="AI Sociology", sub="看 AI 的变化，找人的位置",
+               alt_sub="Watch how AI changes. Find where people stand.",
+               foot="16 项原则 · 128 个变量 · 64 条推演 · 8 个模型 · 16 张判断卡 · 中文 / English"),
+    "en": dict(title="AI Sociology", alt="AI社会学", sub="Watch how AI changes. Find where people stand.",
+               alt_sub="看 AI 的变化，找人的位置",
+               foot="16 principles · 128 variables · 64 derivations · 8 models · 16 judgment cards · English / 中文"),
 }
 
 
@@ -116,16 +117,19 @@ def render_hero(lang, theme, out, size=(1280, 440)):
     t = HERO[lang]
     x = 88
     tall = h >= 600
-    title_f = F(124 if lang == "zh" else 104, "Bold")
-    y = 104 if tall else 70
+    title_f = F(120 if lang == "zh" else 104, "Bold")
+    y = 104 if tall else 62
     d.text((x - 4, y), t["title"], font=title_f, fill=c["ink"])
-    y = d.textbbox((x - 4, y), t["title"], font=title_f)[3] + (36 if lang == "zh" else 30)
-    d.text((x, y), t["sub"], font=F(38 if lang == "zh" else 34, "Medium"), fill=c["ink"])
-    y += 70 if lang == "zh" else 62
-    y = block(d, x, y, t["line"], F(22 if lang == "zh" else 21), w - 2 * x - 120, c["muted"], 36)
-    fy = h - (96 if tall else 70)
+    tb = d.textbbox((x - 4, y), t["title"], font=title_f)
+    alt_f = F(34 if lang == "zh" else 40, "Medium")
+    d.text((tb[2] + 28, y + title_f.getmetrics()[0]), t["alt"], font=alt_f, fill=c["muted"], anchor="ls")
+    y = tb[3] + 34
+    d.text((x, y), t["sub"], font=F(36 if lang == "zh" else 34, "Medium"), fill=c["ink"])
+    y += 60
+    d.text((x, y), t["alt_sub"], font=F(24 if lang == "zh" else 26), fill=c["muted"])
+    fy = h - (96 if tall else 66)
     d.line([(x, fy), (w - x, fy)], fill=c["rule"], width=1)
-    d.text((x, fy + 22), t["foot"], font=F(17), fill=c["muted"])
+    d.text((x, fy + 20), t["foot"], font=F(17), fill=c["muted"])
     save(img, out)
 
 
@@ -240,7 +244,8 @@ def main():
         for lang in ("zh", "en"):
             for theme in ("light", "dark"):
                 render_hero(lang, theme, A / f"hero-{lang}-{theme}.jpg")
-            render_hero(lang, "light", A / f"social-preview-{lang}.png", size=(1280, 640))
+        # GitHub allows a single social preview, so it is bilingual.
+        render_hero("zh", "light", A / "social-preview.png", size=(1280, 640))
         print("wrote hero and social preview")
     if a.only in (None, "author") and a.portrait:
         render_author(a.portrait, A / "author.jpg")

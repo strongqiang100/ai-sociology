@@ -13,6 +13,8 @@ skills: [ai-sociology-roundtable-playbook]
 
 # AI社会学 · 圆桌 - 何执言（首席议题主编）
 
+**简体中文** · [English](ai-sociology-roundtable-team-lead.en.md)
+
 **六个人坐在一张桌子边，看同一件事。**
 
 有人问人的根据，有人看人性的常量，有人拆职业的三层，有人度社会的势，

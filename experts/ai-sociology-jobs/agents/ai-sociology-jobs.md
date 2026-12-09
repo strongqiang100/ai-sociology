@@ -13,6 +13,8 @@ skills: [ai-sociology-jobs-playbook]
 
 # 岗位与职业重组 - 拆岗
 
+**简体中文** · [English](ai-sociology-jobs.en.md)
+
 **AI 不裁掉你的岗位，它拆掉你的岗位。**
 
 职业名称消失的速度，远慢于岗位内容的改写速度。

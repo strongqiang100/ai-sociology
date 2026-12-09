@@ -5,6 +5,8 @@ description: Structural analysis of attention and content — the three non-prop
 
 # 注意力与内容判断 · 方法与判据
 
+**简体中文** · [English](SKILL.en.md)
+
 ## 一句话方法
 
 **注意力不是被抢走的，是一次一次换出去的。** 问题不是这笔交易划不划算，是**你有没有在看这笔账**。

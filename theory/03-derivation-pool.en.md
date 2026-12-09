@@ -1,5 +1,7 @@
 # Volume III · Derivation pool
 
+[简体中文](03-derivation-pool.zh-CN.md) · **English** · [Theory index](README.md)
+
 **64 cards: 32 pairs, 20 triples and 12 quadruples.** Every card is a conditional hypothesis (H), not an empirical finding. Reference IDs identify related conceptual sources, not validation of these AI-specific claims. MODEL denotes a project accounting relation or thought experiment. Listed variables are focal inputs or moderators; outcomes appear in the branches. Background conditions are assumptions, not controls already established in data.
 
 Review sequence: define population and horizon → establish input changes → trace the mechanism → compare branches → assess rival explanations. A third variable may mediate or moderate; a four-variable card does not assert that only four factors exist. Preregister roles for the study. Opposite results should revise the path, not trigger unlimited ad hoc conditions to protect it.

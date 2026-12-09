@@ -1,5 +1,7 @@
 # Volume I · Foundations of AI Sociology
 
+[简体中文](01-foundations.zh-CN.md) · **English** · [Theory index](README.md)
+
 ## Human Finitude, Expanding Generation, and the Reorganization of Social Order
 
 **AI Sociology · AI社会学**

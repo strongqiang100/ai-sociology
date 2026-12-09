@@ -1,5 +1,7 @@
 # 焦虑分离工作卡
 
+**简体中文** · [English](anxiety-decomp-card.en.md)
+
 **用户的原话（抄下来，不要转述）**：
 
 ---

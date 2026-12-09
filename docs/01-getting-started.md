@@ -29,7 +29,7 @@ The main conclusion everything derives from:
 | **A2 · Objectives diverge** | "It understands me" is not "it acts for me" |
 
 Everything else in this project is a derivation from these two. If you only read one thing, read
-[module 01](../experts/ai-sociology/skills/ai-sociology-framework/references/01_公理定理与推演链.md).
+[module 01](../experts/ai-sociology/skills/ai-sociology-framework/references/01-axioms-and-reasoning.en.md).
 
 ### Step 2 — Learn the four standing formulations (2 minutes)
 
@@ -53,11 +53,11 @@ Occupation          What gets replaced is "work that can be fully written down",
 
 | If you want to… | Start with |
 | :--- | :--- |
-| Judge whether some AI development will actually happen | [Variable Audit](../skills/ai-sociology-variable-audit) |
-| Understand your own job situation | [Role Scan](../skills/ai-sociology-role-scan) |
-| Deal with anxiety you cannot name | [Anxiety Decomposition](../skills/ai-sociology-anxiety-decomp) |
-| Think about what humans are still for | [Where Humans Stand](../skills/ai-sociology-human-position) |
-| Have several angles on one hard question at once | [The roundtable](../experts/ai-sociology-roundtable) |
+| Judge whether some AI development will actually happen | [Variable Audit](../skills/ai-sociology-variable-audit/README.en.md) |
+| Understand your own job situation | [Role Scan](../skills/ai-sociology-role-scan/README.en.md) |
+| Deal with anxiety you cannot name | [Anxiety Decomposition](../skills/ai-sociology-anxiety-decomp/README.en.md) |
+| Think about what humans are still for | [Where Humans Stand](../skills/ai-sociology-human-position/README.en.md) |
+| Have several angles on one hard question at once | [The roundtable](../experts/ai-sociology-roundtable/README.en.md) |
 
 ### Step 4 — Install something, or do not (optional)
 
@@ -78,7 +78,7 @@ Instead of asking "will this happen?", ask "what does this depend on, and which 
 right now?"
 
 Conclusions expire. A variable list keeps working. The eight questions live in
-[module 02](../experts/ai-sociology/skills/ai-sociology-framework/references/02_变量盘查八问.md).
+[module 02](../experts/ai-sociology/skills/ai-sociology-framework/references/02-variable-checklist.en.md).
 </details>
 
 <details>

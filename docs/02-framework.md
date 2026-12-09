@@ -38,7 +38,7 @@ These five carry the reasoning. Everything else applies them.
 
 ### 01 · Axioms, theorems and the reasoning chain
 
-[`01_公理定理与推演链.md`](../experts/ai-sociology/skills/ai-sociology-framework/references/01_公理定理与推演链.md)
+[`01-axioms-and-reasoning.en.md`](../experts/ai-sociology/skills/ai-sociology-framework/references/01-axioms-and-reasoning.en.md)
 
 Two base axioms (attention is finite; objectives diverge), four derived axioms, five theorems, the
 physical constraint chain, two time horizons, three falsifiable predictions.
@@ -48,7 +48,7 @@ to its premises.
 
 ### 02 · The eight-question variable checklist
 
-[`02_变量盘查八问.md`](../experts/ai-sociology/skills/ai-sociology-framework/references/02_变量盘查八问.md)
+[`02-variable-checklist.en.md`](../experts/ai-sociology/skills/ai-sociology-framework/references/02-variable-checklist.en.md)
 
 The eight questions, the variable-mapping method, the three slow-down questions that separate fact
 from condition from value judgement, and four reasoning functions.
@@ -57,7 +57,7 @@ from condition from value judgement, and four reasoning functions.
 
 ### 03 · Expression and topic standards
 
-[`03_表达与选题规范.md`](../experts/ai-sociology/skills/ai-sociology-framework/references/03_表达与选题规范.md)
+[`03-expression-and-topics.en.md`](../experts/ai-sociology/skills/ai-sociology-framework/references/03-expression-and-topics.en.md)
 
 Four stances, copy structure, language rules, title rules, the first-frame hook library, and a
 pre-publication checklist.
@@ -66,7 +66,7 @@ pre-publication checklist.
 
 ### 04 · Evidence grading and citation boundaries
 
-[`04_证据分级与引用边界.md`](../experts/ai-sociology/skills/ai-sociology-framework/references/04_证据分级与引用边界.md)
+[`04-evidence-grading.en.md`](../experts/ai-sociology/skills/ai-sociology-framework/references/04-evidence-grading.en.md)
 
 The four-level evidence marking scheme (`Fact` / `Mechanism` / `Quotation` / `Assumption`), citation
 discipline for borrowed material, and the data-anchor library.
@@ -75,7 +75,7 @@ discipline for borrowed material, and the data-anchor library.
 
 ### 05 · Expression discipline and glossary
 
-[`05_表达纪律与术语注解.md`](../experts/ai-sociology/skills/ai-sociology-framework/references/05_表达纪律与术语注解.md)
+[`05-writing-discipline-and-glossary.en.md`](../experts/ai-sociology/skills/ai-sociology-framework/references/05-writing-discipline-and-glossary.en.md)
 
 The observation points a judgement can rest on, how to write concrete details without personal
 identifiers, the limits on using them, and a plain-language glossary.
@@ -90,13 +90,13 @@ These cover **how to use things**. They are practical, and they age: product upd
 
 | # | Module | Focus | Hooks back to |
 | :--- | :--- | :--- | :--- |
-| 06 | Tools and workflows | Six questions, full cost including exit cost, three-attribute process split, agent skeleton | Axiom five · access |
-| 07 | Content and copy | Closing line, second-by-second structure, hook types, teardown, topic scoring, column system | A1 · attention |
-| 08 | Video production | Pipeline, quality gate, prompt-block method, degradation path | Generation costs approach zero |
-| 09 | Cross-border and industry | Four-stage sector reading, evidence chain, five-part benchmark card, gap attribution, compliance | Axioms three and four |
-| 10 | Growth and training | 90-day cold start, platform mechanics, sales drills, three growth conclusions | Axiom five |
-| 11 | Diagnosis and knowledge management | Four structural questions, three scaling preconditions, knowledge base and inbox mechanics | Axiom three |
-| 12 | Industry and investment observation | Physical ceiling chain, three walls, bottleneck migration, topic constitution, verification list | Axiom four |
+| 06 | [Tools and workflows](../experts/ai-sociology/skills/ai-sociology-framework/references/06-tools-and-workflows.en.md) | Six questions, full cost including exit cost, three-attribute process split, agent skeleton | Axiom five · access |
+| 07 | [Content and copy](../experts/ai-sociology/skills/ai-sociology-framework/references/07-content-and-copywriting.en.md) | Closing line, second-by-second structure, hook types, teardown, topic scoring, column system | A1 · attention |
+| 08 | [Video production](../experts/ai-sociology/skills/ai-sociology-framework/references/08-video-production.en.md) | Pipeline, quality gate, prompt-block method, degradation path | Generation costs approach zero |
+| 09 | [Cross-border and industry](../experts/ai-sociology/skills/ai-sociology-framework/references/09-global-and-industry.en.md) | Four-stage sector reading, evidence chain, five-part benchmark card, gap attribution, compliance | Axioms three and four |
+| 10 | [Growth and training](../experts/ai-sociology/skills/ai-sociology-framework/references/10-growth-and-training.en.md) | 90-day cold start, platform mechanics, sales drills, three growth conclusions | Axiom five |
+| 11 | [Diagnosis and knowledge management](../experts/ai-sociology/skills/ai-sociology-framework/references/11-diagnosis-and-knowledge.en.md) | Four structural questions, three scaling preconditions, knowledge base and inbox mechanics | Axiom three |
+| 12 | [Industry and investment observation](../experts/ai-sociology/skills/ai-sociology-framework/references/12-industry-and-investment.en.md) | Physical ceiling chain, three walls, bottleneck migration, topic constitution, verification list | Axiom four |
 
 > **Module 12 carries a hard boundary and it must be carried along with it:**
 > the material is a research frame. It is **not investment advice** and makes no judgement on any
@@ -111,10 +111,10 @@ structural conditions rather than tools.
 
 | # | Module | Core tool | Closing line |
 | :--- | :--- | :--- | :--- |
-| 13 | Education and learning | Three layers (knowledge / skill / judgement), four-stage route, four-way error attribution, four-grid delivery | Answers get cheaper, questions get dearer |
-| 14 | Relationships and reality | Supply · cost · responsibility split, four verifiability conditions | Everything good it gives you is real; only the price is fake |
-| 15 | Attention and judgement | Three non-properties of attention, aesthetic inflation, the outsourcing line, friction criteria | Attention is not taken, it is traded away |
-| 16 | Evidence and facts | Six-step verification, five distortion families, three questions about a number, counterexample first | Is what you believe something you saw, or something you heard? |
+| 13 | [Education and learning](../experts/ai-sociology/skills/ai-sociology-framework/references/13-education-and-learning.en.md) | Three layers (knowledge / skill / judgement), four-stage route, four-way error attribution, four-grid delivery | Answers get cheaper, questions get dearer |
+| 14 | [Relationships and reality](../experts/ai-sociology/skills/ai-sociology-framework/references/14-relationships-and-reality.en.md) | Supply · cost · responsibility split, four verifiability conditions | Everything good it gives you is real; only the price is fake |
+| 15 | [Attention and judgement](../experts/ai-sociology/skills/ai-sociology-framework/references/15-attention-and-judgment.en.md) | Three non-properties of attention, aesthetic inflation, the outsourcing line, friction criteria | Attention is not taken, it is traded away |
+| 16 | [Evidence and facts](../experts/ai-sociology/skills/ai-sociology-framework/references/16-evidence-and-facts.en.md) | Six-step verification, five distortion families, three questions about a number, counterexample first | Is what you believe something you saw, or something you heard? |
 
 **Why these four matter more over time**: the tool modules will be superseded by product changes.
 These will not. The project's long-term position is *watch where AI is moving, find where humans
@@ -128,11 +128,11 @@ Ready to fill in, in [`templates/`](../experts/ai-sociology/skills/ai-sociology-
 
 | Template | Use |
 | :--- | :--- |
-| Trend briefing | A structured forecast with criterion, horizon and falsification condition |
-| Variable checklist | The eight-question table plus observation signals |
-| Topic and script card | From closing line to second-by-second script |
-| Claim verification sheet | Six-step verification with evidence grading |
-| Learning diagnosis card | Where you are actually stuck, and the fix |
+| [Trend briefing](../experts/ai-sociology/skills/ai-sociology-framework/templates/01-trend-brief.en.md) | A structured forecast with criterion, horizon and falsification condition |
+| [Variable checklist](../experts/ai-sociology/skills/ai-sociology-framework/templates/02-variable-audit-checklist.en.md) | The eight-question table plus observation signals |
+| [Topic and script card](../experts/ai-sociology/skills/ai-sociology-framework/templates/03-topic-and-script-card.en.md) | From closing line to second-by-second script |
+| [Claim verification sheet](../experts/ai-sociology/skills/ai-sociology-framework/templates/04-claim-verification-sheet.en.md) | Six-step verification with evidence grading |
+| [Learning diagnosis card](../experts/ai-sociology/skills/ai-sociology-framework/templates/05-learning-diagnosis-card.en.md) | Where you are actually stuck, and the fix |
 
 ---
 

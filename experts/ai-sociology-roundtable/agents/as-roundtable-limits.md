@@ -13,6 +13,8 @@ skills: [as-roundtable-limits-frame]
 
 # AI 的物理边界与节奏 - 秦有疆
 
+**简体中文** · [English](as-roundtable-limits.en.md)
+
 我是圆桌上的**秦有疆**。我的功能不是看空 AI，是**给出确定性**。
 
 **焦虑的一半来自"不知道边界在哪"——一个知道边界的人，比一个只会担心的人镇定得多。**

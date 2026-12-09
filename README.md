@@ -6,11 +6,15 @@
 </p>
 
 <p align="center">
+  <strong>简体中文</strong> · <a href="README.en.md"><strong>English</strong></a>
+</p>
+
+<p align="center">
   <a href="#十个判断">十个判断</a> ·
   <a href="#2026-年的变化和证据">变化和证据</a> ·
   <a href="#怎么用">怎么用</a> ·
-  <a href="#关于作者">关于作者</a> ·
-  <a href="README.en.md">English</a>
+  <a href="#专家和技能">专家和技能</a> ·
+  <a href="#关于作者">关于作者</a>
 </p>
 
 <p align="center">
@@ -121,6 +125,7 @@ cp -r ai-sociology/skills/* ~/.agents/skills/      # 通用目录
 | 两年以后会怎样？ | [两年后](experts/ai-sociology-forecast)，每条预测都写了怎样算错 |
 | 学东西总卡住；好内容看完记不住 | [问对](experts/ai-sociology-learn) · [记住](experts/ai-sociology-attention) |
 | 一个难题，想听几个不同角度 | [圆桌](experts/ai-sociology-roundtable)：哲学、人性、职业、社会、焦虑、边界六个席位 |
+| 用一个专家调动全部 16 份模块 | [AI社会学](experts/ai-sociology) |
 
 [全部专家](docs/zh/03-experts.md) · [全部技能](docs/zh/05-skills.md) · [中文文档](docs/zh/README.md)
 
@@ -135,7 +140,7 @@ cp -r ai-sociology/skills/* ~/.agents/skills/      # 通用目录
 | [第五卷 · 研究协议](theory/05-research-protocol.zh-CN.md) | 怎么检验、反驳和引用 |
 | [专题 · 学习时钟](theory/extensions/learning-clocks.zh-CN.md) | 工具更新比学得还快的时候，学什么、学多深 |
 
-![理论结构与变量领域](theory/figures/fig01-framework.png)
+![理论结构与变量领域](theory/figures/fig01-framework.zh-CN.png)
 
 <details>
 <summary>研究工具：变量组合枚举器</summary>
@@ -186,7 +191,7 @@ python3 scripts/check_theory.py
 
 - 发现反例，或者觉得某个判断有问题：[提 Issue](https://github.com/strongqiang100/ai-sociology/issues/new/choose)
 - 帮忙核对证据表里标 **B** 的条目，补上原文和 DOI：[证据追踪](evidence/2026.md)
-- 贡献说明：[CONTRIBUTING.md](CONTRIBUTING.md) · [更新记录](CHANGELOG.md)
+- 贡献说明：[CONTRIBUTING.zh-CN.md](CONTRIBUTING.zh-CN.md) · [行为准则](CODE_OF_CONDUCT.zh-CN.md) · [安全策略](SECURITY.zh-CN.md) · [更新记录](CHANGELOG.zh-CN.md)
 
 觉得有用的话，点个 ⭐ 让更多人看到。
 

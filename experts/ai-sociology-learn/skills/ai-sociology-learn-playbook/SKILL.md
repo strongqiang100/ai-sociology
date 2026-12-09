@@ -5,6 +5,8 @@ description: Learning diagnosis and question-upgrading — the three-layer knowl
 
 # AI 时代学习与提问 · 方法与诊断
 
+**简体中文** · [English](SKILL.en.md)
+
 ## 一句话方法
 
 **先诊断卡在哪一层，再谈怎么练。** 把技能层的问题误诊为知识层，是最常见的浪费。

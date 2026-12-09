@@ -83,13 +83,13 @@
 
 | # | 模块 | 重点 | 挂回 |
 | :--- | :--- | :--- | :--- |
-| 06 | 工具与工作流 | 六个问题、含退出成本的完整成本、流程三属性拆分、Agent 骨架 | 公理五 · 智能入口 |
-| 07 | 内容与文案 | 收口句、逐秒结构、钩子类型、拆解、选题评分、栏目体系 | A1 · 注意力 |
-| 08 | 视频生产 | 生产流水线、品质门禁、提示词积木法、降级路径 | 生成成本趋零 |
-| 09 | 出海与行业 | 四段行业认知、证据链、对标五段卡、差距归因、合规 | 公理三与公理四 |
-| 10 | 增长与训练 | 冷启动 90 天、平台机制、销售训练、成长三结论 | 公理五 |
-| 11 | 诊断与知识管理 | 结构四问、规模化三前提、知识库与收件箱机制 | 公理三 |
-| 12 | 产业与投资观察 | 物理上限链条、三重墙、瓶颈迁移、题材体质、验证清单 | 公理四 |
+| 06 | [工具与工作流](../../experts/ai-sociology/skills/ai-sociology-framework/references/06_工具与工作流分册.md) | 六个问题、含退出成本的完整成本、流程三属性拆分、Agent 骨架 | 公理五 · 智能入口 |
+| 07 | [内容与文案](../../experts/ai-sociology/skills/ai-sociology-framework/references/07_内容与文案分册.md) | 收口句、逐秒结构、钩子类型、拆解、选题评分、栏目体系 | A1 · 注意力 |
+| 08 | [视频生产](../../experts/ai-sociology/skills/ai-sociology-framework/references/08_视频生产分册.md) | 生产流水线、品质门禁、提示词积木法、降级路径 | 生成成本趋零 |
+| 09 | [出海与行业](../../experts/ai-sociology/skills/ai-sociology-framework/references/09_出海与行业分册.md) | 四段行业认知、证据链、对标五段卡、差距归因、合规 | 公理三与公理四 |
+| 10 | [增长与训练](../../experts/ai-sociology/skills/ai-sociology-framework/references/10_增长与训练分册.md) | 冷启动 90 天、平台机制、销售训练、成长三结论 | 公理五 |
+| 11 | [诊断与知识管理](../../experts/ai-sociology/skills/ai-sociology-framework/references/11_诊断与知识管理分册.md) | 结构四问、规模化三前提、知识库与收件箱机制 | 公理三 |
+| 12 | [产业与投资观察](../../experts/ai-sociology/skills/ai-sociology-framework/references/12_产业与投资观察分册.md) | 物理上限链条、三重墙、瓶颈迁移、题材体质、验证清单 | 公理四 |
 
 > **模块 12 自带一条硬边界，引用时必须一并带上：**
 > 这些材料是研究框架，**不构成投资建议**，也不对任何标的作出判断。涉及资金决策，请咨询持牌专业人士。
@@ -102,10 +102,10 @@
 
 | # | 模块 | 核心工具 | 收口句 |
 | :--- | :--- | :--- | :--- |
-| 13 | 教育与学习 | 三层（知识 / 技能 / 判断）、学习路线四段、错题归因四类、交付四格法 | 答案越来越便宜，问题越来越贵 |
-| 14 | 关系与真实 | 供给 · 代价 · 责任三分、真实性四条件 | 它给你的一切好都是真的，只有代价是假的 |
-| 15 | 注意力与判断 | 注意力的三不可、审美通胀、外包判断的界线、摩擦取舍判据 | 注意力不是被抢走的，是一次一次换出去的 |
-| 16 | 证据与事实 | 核验六步、五类失真、数据口径三问、反例优先 | 你信的那一条，是“看到”的，还是“听说”的？ |
+| 13 | [教育与学习](../../experts/ai-sociology/skills/ai-sociology-framework/references/13_教育与学习分册.md) | 三层（知识 / 技能 / 判断）、学习路线四段、错题归因四类、交付四格法 | 答案越来越便宜，问题越来越贵 |
+| 14 | [关系与真实](../../experts/ai-sociology/skills/ai-sociology-framework/references/14_关系与真实分册.md) | 供给 · 代价 · 责任三分、真实性四条件 | 它给你的一切好都是真的，只有代价是假的 |
+| 15 | [注意力与判断](../../experts/ai-sociology/skills/ai-sociology-framework/references/15_注意力与判断分册.md) | 注意力的三不可、审美通胀、外包判断的界线、摩擦取舍判据 | 注意力不是被抢走的，是一次一次换出去的 |
+| 16 | [证据与事实](../../experts/ai-sociology/skills/ai-sociology-framework/references/16_证据与事实分册.md) | 核验六步、五类失真、数据口径三问、反例优先 | 你信的那一条，是“看到”的，还是“听说”的？ |
 
 **为什么这四个模块会越来越重要**：工具模块会被产品变化取代，这四个不会。项目的长期定位是*看 AI 的变化，找人的位置*，回答这件事的正是这一组。
 
@@ -117,17 +117,17 @@
 
 | 模板 | 用途 |
 | :--- | :--- |
-| 趋势评估简报 | 带判据、时间尺度和证伪条件的结构化预测 |
-| 变量盘查清单 | 八问表格加观察信号 |
-| 选题与口播成稿卡 | 从收口句到逐秒脚本 |
-| 说法核验表 | 带证据分级的核验六步 |
-| 学习诊断卡 | 你到底卡在哪里，以及怎么解 |
+| [趋势评估简报](../../experts/ai-sociology/skills/ai-sociology-framework/templates/01_趋势评估简报.md) | 带判据、时间尺度和证伪条件的结构化预测 |
+| [变量盘查清单](../../experts/ai-sociology/skills/ai-sociology-framework/templates/02_变量盘查清单.md) | 八问表格加观察信号 |
+| [选题与口播成稿卡](../../experts/ai-sociology/skills/ai-sociology-framework/templates/03_选题与口播成稿卡.md) | 从收口句到逐秒脚本 |
+| [说法核验表](../../experts/ai-sociology/skills/ai-sociology-framework/templates/04_说法核验表.md) | 带证据分级的核验六步 |
+| [学习诊断卡](../../experts/ai-sociology/skills/ai-sociology-framework/templates/05_学习诊断卡.md) | 你到底卡在哪里，以及怎么解 |
 
 ---
 
 ## 新增一个模块
 
-见 [CONTRIBUTING.md](../../CONTRIBUTING.md)。简要来说：
+见 [CONTRIBUTING.zh-CN.md](../../CONTRIBUTING.zh-CN.md)。简要来说：
 
 1. 按六段结构写进 `references/`
 2. **在每一张导航表里登记**：这是最容易被忘掉的一步

@@ -34,21 +34,33 @@ for stem in ['01-foundations','02-variable-atlas','03-derivation-pool','04-games
     pattern={'01-foundations':r'### (P\d\d)', '02-variable-atlas':r'\| (V\d{3}) \|','03-derivation-pool':r'### (D\d{3})', '04-games-and-models':r'## (M\d\d)'}.get(stem)
     if pattern: assert re.findall(pattern,a)==re.findall(pattern,b),stem
 assert len(re.findall(r'[\u4e00-\u9fff]',(T/'01-foundations.zh-CN.md').read_text()))>=10000
-for path in [ROOT/'README.md', ROOT/'README.en.md',*T.rglob('*.md'),*(ROOT/'cards').glob('*.md'),*(ROOT/'evidence').glob('*.md'),*(ROOT/'docs').rglob('*.md'),*ROOT.glob('*.md')]:
+for path in [ROOT/'README.md', ROOT/'README.en.md',*T.rglob('*.md'),*(ROOT/'cards').glob('*.md'),*(ROOT/'evidence').glob('*.md'),*(ROOT/'prompts').glob('*.md'),*(ROOT/'docs').rglob('*.md'),*(ROOT/'experts').rglob('*.md'),*(ROOT/'skills').rglob('*.md'),*ROOT.glob('*.md')]:
     text=path.read_text(encoding='utf-8')
-    assert text.count('```')%2==0,path
-    # A blank line inside a pipe table ends the table on GitHub; later rows render as plain text.
     lines=text.split('\n')
-    for i in range(len(lines)-2):
-        if lines[i].startswith('|') and not lines[i+1].strip() and lines[i+2].startswith('|'):
-            following=lines[i+3] if i+3<len(lines) else ''
+    fence_lines=[l for l in lines if re.match(r'^\s*```',l)]
+    assert len(fence_lines)%2==0,path
+    in_code=False
+    clean=[]
+    for l in lines:
+        if re.match(r'^\s*```',l):
+            in_code=not in_code
+            clean.append('')
+        else:
+            clean.append('' if in_code else l)
+    # A blank line inside a pipe table ends the table on GitHub; later rows render as plain text.
+    for i in range(len(clean)-2):
+        if clean[i].startswith('|') and not clean[i+1].strip() and clean[i+2].startswith('|'):
+            following=clean[i+3] if i+3<len(clean) else ''
             assert re.match(r'^\|[\s:|-]+\|\s*$',following),(path,i+3,'blank line inside a Markdown table')
-    for target in re.findall(r'\]\(([^)]+)\)',text):
-        if re.match(r'^[a-z]+:',target) or target.startswith('#'): continue
-        target=unquote(target.split('#',1)[0])
+    clean_text='\n'.join(clean)
+    for target in re.findall(r'\]\(([^)]+)\)',clean_text):
+        target=target.strip()
+        if not target or re.match(r'^[a-zA-Z]+:',target) or target.startswith('#'): continue
+        target=unquote(target.split()[0].split('#',1)[0])
+        if not target: continue
         assert (path.parent/target).exists(),(path,target)
-    for target in re.findall(r'<img[^>]+src="([^"]+)"',text)+re.findall(r'srcset="([^"]+)"',text):
-        if re.match(r'^[a-z]+:',target): continue
+    for target in re.findall(r'<img[^>]+src="([^"]+)"',clean_text)+re.findall(r'srcset="([^"]+)"',clean_text):
+        if re.match(r'^[a-zA-Z]+:',target): continue
         assert (path.parent/target).exists(),(path,target)
 
 # Exhaustively compare small enumerations, plus full-catalog boundaries.

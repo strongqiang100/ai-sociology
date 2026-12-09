@@ -69,7 +69,7 @@ people actually collide with**, not a policy analysis.
 
 | Item | Notes |
 | :--- | :--- |
-| **Full English translation of the 16 modules** | `README.en.md` and `docs/` are already in English; the modules themselves are Chinese |
+| **Full English translation of the 16 modules** | Completed (2026-12-10): all 16 modules, all 8 experts, all 6 skills and all templates now ship in both Chinese and English |
 | **A `verify.sh` one-liner** | Wrapper so contributors can validate without knowing the Python path |
 | **Archive build script** | Generate `dist/` reproducibly instead of committing the archives |
 | **Release automation** | Tag → build → attach archives to a GitHub Release |

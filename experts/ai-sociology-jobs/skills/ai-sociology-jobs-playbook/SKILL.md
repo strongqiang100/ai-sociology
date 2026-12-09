@@ -5,6 +5,8 @@ description: Task-level job decomposition — the three task attributes (writabl
 
 # 岗位与职业重组 · 方法与判据
 
+**简体中文** · [English](SKILL.en.md)
+
 ## 一句话方法
 
 **不拆岗位，拆任务。** 岗位名称消失得慢，岗位内容改写得更快。

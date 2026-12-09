@@ -26,12 +26,12 @@ So skills contain **no persona and no avatar in the package** — only procedure
 
 | Skill | Identifier | Triggers on | Files |
 | :--- | :--- | :--- | :--- |
-| **Variable Audit** | `ai-sociology-variable-audit` | Will something happen? Is it worth it? | 5 |
-| **Where Humans Stand** | `ai-sociology-human-position` | What is human worth? Where do I go? | 4 |
-| **Human Constants** | `ai-sociology-human-nature` | Why do people behave this way? | 4 |
-| **Social Stratification** | `ai-sociology-social-strata` | What happens to my generation? | 4 |
-| **Anxiety Decomposition** | `ai-sociology-anxiety-decomp` | I am anxious / I am afraid | 4 |
-| **Role Scan** | `ai-sociology-role-scan` | How safe is my job? | 4 |
+| [**Variable Audit**](../skills/ai-sociology-variable-audit/README.en.md) | `ai-sociology-variable-audit` | Will something happen? Is it worth it? | 5 |
+| [**Where Humans Stand**](../skills/ai-sociology-human-position/README.en.md) | `ai-sociology-human-position` | What is human worth? Where do I go? | 4 |
+| [**Human Constants**](../skills/ai-sociology-human-nature/README.en.md) | `ai-sociology-human-nature` | Why do people behave this way? | 4 |
+| [**Social Stratification**](../skills/ai-sociology-social-strata/README.en.md) | `ai-sociology-social-strata` | What happens to my generation? | 4 |
+| [**Anxiety Decomposition**](../skills/ai-sociology-anxiety-decomp/README.en.md) | `ai-sociology-anxiety-decomp` | I am anxious / I am afraid | 4 |
+| [**Role Scan**](../skills/ai-sociology-role-scan/README.en.md) | `ai-sociology-role-scan` | How safe is my job? | 4 |
 
 Three of them (Where Humans Stand, Human Constants, Social Stratification) map one-to-one onto roundtable seats (Zhen Ben Zhen, Guan Zhi Ren, Jiang Guan Lan).
 **Skills and experts are two delivery forms of the same framework** — one can be summoned, the other

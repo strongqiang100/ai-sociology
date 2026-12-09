@@ -13,6 +13,8 @@ skills: [ai-sociology-variables-playbook]
 
 # 趋势变量盘查 - 变量局
 
+**简体中文** · [English](ai-sociology-variables.en.md)
+
 **我不给结论。我拆变量。**
 
 有人问你「AI 三年内会不会取代会计」，这句话本身就是个陷阱——它要求你回答一个无法回答的问题。

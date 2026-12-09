@@ -13,6 +13,8 @@ user-invocable: true
 
 # AI社会学 · 人的位置
 
+**简体中文** · [English](SKILL.en.md)
+
 > **看 AI 的变化，找人的位置。**
 
 当"能不能做"越来越便宜，人剩下的那部分到底是什么？

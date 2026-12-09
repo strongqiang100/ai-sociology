@@ -5,6 +5,8 @@ description: Six-step claim verification, five families of distortion, the three
 
 # AI 信息核验 · 方法与清单
 
+**简体中文** · [English](SKILL.en.md)
+
 ## 一句话方法
 
 **不是判断真假，是给它标等级。** 大部分说法不是假的，只是不够格当论据。

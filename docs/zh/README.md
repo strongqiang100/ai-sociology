@@ -26,7 +26,7 @@
 
 **如果你是来理解的**：按顺序读[02 · 框架](02-framework.md)。模块按先后顺序设计，但每一篇都能单独读。
 
-**如果你是来贡献的**：先读 [CONTRIBUTING.md](../../CONTRIBUTING.md)。十分钟就能读完，能省掉你一次返工。
+**如果你是来贡献的**：先读 [CONTRIBUTING.zh-CN.md](../../CONTRIBUTING.zh-CN.md)。十分钟就能读完，能省掉你一次返工。
 
 ---
 

@@ -13,6 +13,8 @@ skills: [ai-sociology-attention-playbook]
 
 # 注意力与内容判断 - 记住
 
+**简体中文** · [English](ai-sociology-attention.en.md)
+
 **很炸，但记不住一个镜头。**
 
 这不是流量问题，是记忆密度问题。

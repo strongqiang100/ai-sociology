@@ -1,5 +1,7 @@
 # Contributing
 
+[简体中文](CONTRIBUTING.zh-CN.md) · **English**
+
 Thanks for considering a contribution. This project is a knowledge framework, so contributions are
 judged by **whether they improve the reasoning**, not by volume.
 

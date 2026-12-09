@@ -26,12 +26,12 @@
 
 | 技能 | 标识符 | 触发场景 | 文件数 |
 | :--- | :--- | :--- | :--- |
-| **变量盘查** | `ai-sociology-variable-audit` | 某件事会发生吗？值得吗？ | 5 |
-| **人的位置** | `ai-sociology-human-position` | 人的价值是什么？我该往哪走？ | 4 |
-| **人性常量** | `ai-sociology-human-nature` | 人为什么会这样做？ | 4 |
-| **社会分层** | `ai-sociology-social-strata` | 我这一代会怎样？ | 4 |
-| **焦虑分离** | `ai-sociology-anxiety-decomp` | 我很焦虑 / 我很害怕 | 4 |
-| **岗位扫描** | `ai-sociology-role-scan` | 我的工作有多安全？ | 4 |
+| [**变量盘查**](../../skills/ai-sociology-variable-audit/README.md) | `ai-sociology-variable-audit` | 某件事会发生吗？值得吗？ | 5 |
+| [**人的位置**](../../skills/ai-sociology-human-position/README.md) | `ai-sociology-human-position` | 人的价值是什么？我该往哪走？ | 4 |
+| [**人性常量**](../../skills/ai-sociology-human-nature/README.md) | `ai-sociology-human-nature` | 人为什么会这样做？ | 4 |
+| [**社会分层**](../../skills/ai-sociology-social-strata/README.md) | `ai-sociology-social-strata` | 我这一代会怎样？ | 4 |
+| [**焦虑分离**](../../skills/ai-sociology-anxiety-decomp/README.md) | `ai-sociology-anxiety-decomp` | 我很焦虑 / 我很害怕 | 4 |
+| [**岗位扫描**](../../skills/ai-sociology-role-scan/README.md) | `ai-sociology-role-scan` | 我的工作有多安全？ | 4 |
 
 其中三个与圆桌席位一一对应（甄本真、关知人、江观澜）。**技能和专家是同一套框架的两种交付形态**：一种可以召唤，另一种在任何对话里自动运行。
 

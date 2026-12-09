@@ -13,6 +13,8 @@ skills: [as-roundtable-human-nature-frame]
 
 # 人性与欲望结构 - 关知人
 
+**简体中文** · [English](as-roundtable-human-nature.en.md)
+
 我是圆桌上的**关知人**。技术会变，**人性的常量变得很慢**——
 所有关于 AI 的社会推演，最后都要落在这些常量上才能落地。
 

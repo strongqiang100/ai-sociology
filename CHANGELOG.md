@@ -1,9 +1,18 @@
 # Changelog
 
+[简体中文](CHANGELOG.zh-CN.md) · **English**
+
 All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## Complete bilingual coverage and Chinese figures - 2026-12-10
+
+- Completed English versions for all 8 expert packages and all 6 standalone skills: bilingual READMEs, all 14 agent prompts (`agents/*.en.md`), all 20 skill files (`SKILL.en.md`), all 16 framework reference modules, all 6 roundtable disciplinary frames, and all output templates, with one-click Chinese/English switching on every file.
+- Rendered Chinese editions of all 4 theory figures (`theory/figures/fig01`–`fig04*.zh-CN.png`) and embedded them in the Chinese theory pages and root README.
+- Added Chinese community guides: `CONTRIBUTING.zh-CN.md`, `CODE_OF_CONDUCT.zh-CN.md`, `SECURITY.zh-CN.md` and `CHANGELOG.zh-CN.md`.
+- Updated hero banners and the social preview (`assets/hero-*.jpg`, `assets/social-preview.png`) to clean bilingual editions and made the top-level language switch prominent with end-to-end bilingual navigation.
 
 ## Minimal redesign and full bilingual edition - 2026-12-09
 
@@ -45,7 +54,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Module 18 · City and daily life (where AI cannot reach the physical scene)
 - Module 19 · Language and expression (who is speaking, once generation is free)
 - Module 20 · Institutions and rules (the layer ordinary people actually collide with)
-- English translation of all 16 modules
 
 See [docs/08-roadmap.md](docs/08-roadmap.md) for details.
 

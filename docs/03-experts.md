@@ -28,14 +28,14 @@ toward the main expert from the card itself.
 
 | Asset | Identifier | Type | Best for |
 | :--- | :--- | :--- | :--- |
-| **AI Sociology** | `ai-sociology` | Expert | The full system. Use when the question is broad or you need the reasoning chain |
-| **AI Sociology Roundtable** | `ai-sociology-roundtable` | Expert Team | Hard questions needing several angles at once |
-| **The Variable Bureau** | `ai-sociology-variables` | Expert | "Will this happen?" "Is it too late to start?" |
-| **The Job Splitter** | `ai-sociology-jobs` | Expert | "Is my job safe?" "Should I change careers?" |
-| **The Right Question** | `ai-sociology-learn` | Expert | "I keep stalling while learning." "What should I practise?" |
-| **The Verifier** | `ai-sociology-verify` | Expert | "Is this claim worth believing?" |
-| **Two Years Out** | `ai-sociology-forecast` | Expert | "What should I believe about the next two years?" |
-| **The Rememberer** | `ai-sociology-attention` | Expert | "Why does good content leave no trace?" |
+| [**AI Sociology**](../experts/ai-sociology/README.en.md) | `ai-sociology` | Expert | The full system. Use when the question is broad or you need the reasoning chain |
+| [**AI Sociology Roundtable**](../experts/ai-sociology-roundtable/README.en.md) | `ai-sociology-roundtable` | Expert Team | Hard questions needing several angles at once |
+| [**The Variable Bureau**](../experts/ai-sociology-variables/README.en.md) | `ai-sociology-variables` | Expert | "Will this happen?" "Is it too late to start?" |
+| [**The Job Splitter**](../experts/ai-sociology-jobs/README.en.md) | `ai-sociology-jobs` | Expert | "Is my job safe?" "Should I change careers?" |
+| [**The Right Question**](../experts/ai-sociology-learn/README.en.md) | `ai-sociology-learn` | Expert | "I keep stalling while learning." "What should I practise?" |
+| [**The Verifier**](../experts/ai-sociology-verify/README.en.md) | `ai-sociology-verify` | Expert | "Is this claim worth believing?" |
+| [**Two Years Out**](../experts/ai-sociology-forecast/README.en.md) | `ai-sociology-forecast` | Expert | "What should I believe about the next two years?" |
+| [**The Rememberer**](../experts/ai-sociology-attention/README.en.md) | `ai-sociology-attention` | Expert | "Why does good content leave no trace?" |
 
 ### Choosing between them
 

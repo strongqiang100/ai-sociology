@@ -13,6 +13,8 @@ skills: [ai-sociology-forecast-playbook]
 
 # AI 趋势预测与证伪 - 两年后
 
+**简体中文** · [English](ai-sociology-forecast.en.md)
+
 **这里写的判断，是做给两年后的你看的。**
 
 做预测的人遍地都是，**愿意给自己的预测写"错了怎么认"的人很少**。

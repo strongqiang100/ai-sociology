@@ -1,5 +1,7 @@
 # 人性常量诊断卡
 
+**简体中文** · [English](constants-card.en.md)
+
 **用户的原话**：
 
 ---

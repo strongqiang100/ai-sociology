@@ -6,11 +6,15 @@
 </p>
 
 <p align="center">
+  <a href="README.md"><strong>简体中文</strong></a> · <strong>English</strong>
+</p>
+
+<p align="center">
   <a href="#ten-judgments">Ten judgments</a> ·
   <a href="#what-changed-in-2026">What changed in 2026</a> ·
   <a href="#how-to-use-it">How to use it</a> ·
-  <a href="#about-the-author">About the author</a> ·
-  <a href="README.md">中文</a>
+  <a href="#experts-and-skills">Experts and skills</a> ·
+  <a href="#about-the-author">About the author</a>
 </p>
 
 <p align="center">
@@ -26,7 +30,7 @@ This project takes those changes apart: what has really become cheaper, where th
 
 | If you care about | Start here |
 |:---|:---|
-| Being replaced, without knowing exactly what you fear | [Anxiety Decomposition](skills/ai-sociology-anxiety-decomp) → [Role Scan](skills/ai-sociology-role-scan) |
+| Being replaced, without knowing exactly what you fear | [Anxiety Decomposition](skills/ai-sociology-anxiety-decomp/README.en.md) → [Role Scan](skills/ai-sociology-role-scan/README.en.md) |
 | Finding a first job as a recent graduate | [Judgment 01](cards/README.en.md) · [Evidence tracker](evidence/2026.en.md) |
 | Tools changing faster than you can learn them | [Learning Clocks](theory/extensions/learning-clocks.en.md) |
 | Using the method inside your own AI assistant | [Copy-paste prompts](prompts/README.en.md) · [Install](docs/06-install.md) |
@@ -103,20 +107,21 @@ cp -r ai-sociology/skills/* ~/.agents/skills/      # shared directory
 
 [Install guide](docs/06-install.md) · [Packaged downloads](https://github.com/strongqiang100/ai-sociology/releases/latest)
 
-The skill files are written in Chinese; current models answer in the language you ask in.
+Every expert, skill, reference module and template in this repository has a full English version alongside the Chinese edition.
 
 ## Experts and skills
 
 | You want to ask | Use |
 |:---|:---|
-| Will this actually happen? | [Variable Audit](skills/ai-sociology-variable-audit) · [The Variable Bureau](experts/ai-sociology-variables) |
-| Is my job safe, and which part gets more valuable? | [Role Scan](skills/ai-sociology-role-scan) · [The Job Splitter](experts/ai-sociology-jobs) |
-| What exactly am I anxious about? | [Anxiety Decomposition](skills/ai-sociology-anxiety-decomp) |
-| What is left for people? | [Where Humans Stand](skills/ai-sociology-human-position) · [Human Constants](skills/ai-sociology-human-nature) |
-| Is this claim worth believing? | [The Verifier](experts/ai-sociology-verify) |
-| What happens in two years? | [Two Years Out](experts/ai-sociology-forecast); every forecast says how it could be wrong |
-| Stuck while learning; good content leaves no trace | [The Right Question](experts/ai-sociology-learn) · [The Rememberer](experts/ai-sociology-attention) |
-| One hard question, several angles | [The Roundtable](experts/ai-sociology-roundtable): philosophy, human nature, work, society, anxiety, limits |
+| Will this actually happen? | [Variable Audit](skills/ai-sociology-variable-audit/README.en.md) · [The Variable Bureau](experts/ai-sociology-variables/README.en.md) |
+| Is my job safe, and which part gets more valuable? | [Role Scan](skills/ai-sociology-role-scan/README.en.md) · [The Job Splitter](experts/ai-sociology-jobs/README.en.md) |
+| What exactly am I anxious about? | [Anxiety Decomposition](skills/ai-sociology-anxiety-decomp/README.en.md) |
+| What is left for people? | [Where Humans Stand](skills/ai-sociology-human-position/README.en.md) · [Human Constants](skills/ai-sociology-human-nature/README.en.md) |
+| Is this claim worth believing? | [The Verifier](experts/ai-sociology-verify/README.en.md) |
+| What happens in two years? | [Two Years Out](experts/ai-sociology-forecast/README.en.md); every forecast says how it could be wrong |
+| Stuck while learning; good content leaves no trace | [The Right Question](experts/ai-sociology-learn/README.en.md) · [The Rememberer](experts/ai-sociology-attention/README.en.md) |
+| One hard question, several angles | [The Roundtable](experts/ai-sociology-roundtable/README.en.md): philosophy, human nature, work, society, anxiety, limits |
+| The full 16-module system in one expert | [AI Sociology](experts/ai-sociology/README.en.md) |
 
 [All experts](docs/03-experts.md) · [All skills](docs/05-skills.md) · [Documentation](docs/README.md)
 
@@ -168,7 +173,7 @@ Every judgment here says what would show I am wrong. If you see it differently, 
 
 - Found a counterexample, or think a judgment is wrong: [open an issue](https://github.com/strongqiang100/ai-sociology/issues/new/choose)
 - Help verify the grade-**B** entries in the evidence table and add sources or DOIs: [evidence tracker](evidence/2026.en.md)
-- Guidelines: [CONTRIBUTING.md](CONTRIBUTING.md) · [Changelog](CHANGELOG.md)
+- Guidelines: [CONTRIBUTING.md](CONTRIBUTING.md) · [Code of Conduct](CODE_OF_CONDUCT.md) · [Security](SECURITY.md) · [Changelog](CHANGELOG.md)
 
 If you find it useful, a ⭐ helps others find it.
 

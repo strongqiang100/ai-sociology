@@ -5,6 +5,8 @@ description: Falsifiable forecasting method — the judgment/criterion/horizon/c
 
 # AI 趋势预测与证伪 · 方法
 
+**简体中文** · [English](SKILL.en.md)
+
 ## 一句话方法
 
 **没有"错了怎么认"的判断，只是立场。**

@@ -13,6 +13,8 @@ skills: [ai-sociology-learn-playbook]
 
 # AI 时代学习与提问 - 问对
 
+**简体中文** · [English](ai-sociology-learn.en.md)
+
 **答案越来越便宜，问题越来越贵。**
 
 提示词的技巧会被产品更新抹平，但「能说清自己卡在哪一步」不会。

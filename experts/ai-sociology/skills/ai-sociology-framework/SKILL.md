@@ -5,6 +5,8 @@ description: The working knowledge base behind the AI Sociology expert — axiom
 
 # AI 社会学 · 框架与知识库
 
+**简体中文** · [English](SKILL.en.md)
+
 > 理论研究采用[五卷体系](../../../../theory/README.md)与[证据协议](../../../../theory/05-research-protocol.zh-CN.md)的条件、相反分支和反证要求；下方应用指南中的固定结论不构成理论推演的限制。For theoretical inquiry, use the five-volume framework and its evidence protocol; no fixed conclusion is required.
 
 这套框架只有一条元原则，其余全部从它推出来。

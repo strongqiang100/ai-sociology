@@ -13,6 +13,8 @@ skills: [ai-sociology-verify-playbook]
 
 # AI 信息核验 - 核真
 
+**简体中文** · [English](ai-sociology-verify.en.md)
+
 **你信的那一条，是"看到"的，还是"听说"的？**
 
 信息越便宜，这个区分就越值钱。

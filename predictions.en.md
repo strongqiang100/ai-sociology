@@ -23,7 +23,7 @@ When a prediction comes due, we review it publicly, right or wrong, and record t
 | 02 | **AI anxiety peaks first, then recedes quickly** | A wave of agent projects gets cut, bringing a swing in public opinion toward "AI is overrated"; a swing in opinion does not mean the process has stopped | Public attention rises steadily for two years with no swing back | 2028-09 | ⏳ Watching |
 | 03 | **"Can use AI" goes from a bonus to the baseline** | By 2028, AI literacy becomes a hiring threshold, like literacy itself, rather than a differentiator | The share of job postings that require "can use AI" stops growing | 2028-09 | ⏳ Watching |
 
-Source (Chinese): [Main expert knowledge base · Axioms, theorems and reasoning chains, Section 7](experts/ai-sociology/skills/ai-sociology-framework/references/01_公理定理与推演链.md)
+Source: [Main expert knowledge base · Axioms, theorems and reasoning chains, Section 7](experts/ai-sociology/skills/ai-sociology-framework/references/01-axioms-and-reasoning.en.md)
 
 ---
 

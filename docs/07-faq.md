@@ -17,7 +17,7 @@ No, and the difference is testable. A prompt collection optimises the output of 
 is a reasoning framework with stated axioms, derived conclusions, and an explicit rule that **any
 forecast must carry a falsification condition**.
 
-You can check it: pick any claim in [module 01](../experts/ai-sociology/skills/ai-sociology-framework/references/01_公理定理与推演链.md)
+You can check it: pick any claim in [module 01](../experts/ai-sociology/skills/ai-sociology-framework/references/01-axioms-and-reasoning.en.md)
 and trace it back to a premise. If you cannot, that is a bug worth reporting.
 </details>
 
